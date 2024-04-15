@@ -28,7 +28,7 @@ Vorweg ist sicherzustellen, dass Du als Organisationseinheit die Rechte am vorli
 <details>
 <summary>
 
-### 2. Enthält der Datensatz Personendaten oder können Rückschlüsse auf bestimmte Personen gezogen werden?
+### 2. Enthält der Datensatz Personendaten oder sind Rückschlüsse möglich?
 
 </summary>
 Grundsätzlich werden nur Sachdaten als OGD publiziert. Es muss nun aber geprüft werden, ob aus dem publizierten Datensatz Rückschlüsse auf bestimmte Personen gezogen werden können, bzw. ob ein zu publizierender Datensatz ausnahmsweise doch Personendaten enthält und damit die Bestimmungen des Datenschutzrechts einzuhalten sind. Gemäss Art. 3 lit.a DSG gelten als Personendaten, „alle Angaben, die sich auf eine bestimmte oder bestimmbare Person beziehen“. Drei Voraussetzungen müssen erfüllt sein, damit ein Personendatum gegeben ist:

@@ -5,7 +5,7 @@ Die schlussendlich als OGD-Datensätze auf dem OGD-Katalog publizierten Dateien 
 
 Das Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist [hier](https://repo.zg.ch/stat/entryscape/-/wikis/Anwenderhandbuch-OGD-Katalog-Entryscape#distributionen-erfassen) ausführlich Schritt-für-Schritt beschrieben.
 
-<details>
+<details open>
 <summary>
 
 ## Dateiupload
@@ -18,7 +18,7 @@ Werden Dateien aber regelmässig (täglich bis monatlich) aktualisiert, ist das 
 Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus dem Internet zugänglich machen kann,
 </details>
 
-<details>
+<details open>
 <summary>
 
 ## Verlinkung

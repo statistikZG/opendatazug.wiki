@@ -3,4 +3,4 @@ Hier publiziert die kantonale Stelle für Open-Government-Data Wegleitungen und 
 
 Die Seite [OGD-Datenpublikation](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation) beschreibt denn vollständigen Prozess von A bis Z. Die übrigen Seiten sind an den betreffenden Stellen verlinkt.
 
-Bei freuen uns über Kontaktaufnahmen bei Fragen, Unklarheiten oder sonstigen Anliegen.
+Wir freuen uns über Kontaktaufnahmen bei Fragen, Unklarheiten oder sonstigen Anliegen.

@@ -20,11 +20,11 @@ Beim Erstellen von Metadaten sollte darauf geachtet werden, möglichst präzise 
 
 **Gutes Beispiel**
 
-![image](uploads/80d9ef30254200041e7f475a17339204/image.png)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/203e2012-62a2-48b1-9779-a1d3eb97bb5c)
 
 **Schlechtes Beispiel**
 
-![image](uploads/55612d30da5e0cb0777f4147646f06d0/image.png)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/17a5fa86-88e8-403c-9d5a-c562f155f27b)
 
 </details>
 
@@ -50,19 +50,19 @@ Daten und Metadaten enthalten oftmals Angaben zu Datum und Zeit. Es gibt x-versc
 
 Die nachfolgende Beispiele zeigen Ausschnitte aus Tabellen im csv-Format.
 
-![image](uploads/0d940370b88e961e18be8cd7e2c3ad1b/image.png)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/725910b4-6886-4ab8-819f-fd5b039c8f7b)
 
 **Formatierung von Dezimalzahlen und grossen Zahlen**
 
 Dezimalzahlen sollten streng mathematisch mit einem Punkt anstatt eines Kommas geschrieben werden. Auf Tausendertrennzeichen sollte, wiederum streng mathematisch, verzichtet werden. Zwar können derartige Trennzeichen die Lesbarkeit bei der visuellen Betrachtung verbessern, sind aber bei der maschinellen Datenanalyse hinderlich. Zudem kann die Verwendung von Kommas die Integrität von csv-Dateien unterwandern, da sie mit den als Separatoren verwendeten Kommas in Konflikt geraten können.
 
-![image](uploads/b1e071a4f3cedffeb5febadb73da4517/image.png)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/c028d36c-c792-4180-b5bd-9df04ad52a56)
 
 **Standardisierte Buchstaben-Kodierung**
 
 Um eine bestmögliche Kompatibilität mit verwendeten Programmen zu gewährleisten, sollten Buchstaben stets standardisiert kodiert werden. Um diesem Anspruch gerecht zu werden, sollten Sie Buchstaben als [UTF-8](https://www.w3schools.com/charsets/ref_html_utf8.asp) kodieren. URF-8 beschreibt Unicode, einen gängigen Standard zur Wiedergabe von Buchstaben und Symbolen. Um die Gefahr von Konflikten weiter zu reduzieren, wird empfohlen auf Umlaute zu verzichten und diese stattdessen auszuschreiben.
 
-![image](uploads/f5b3807a0a5cc038e07bd972ce115761/image.png)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/173bc0cc-3caf-419f-b6ff-41ed75e196fc)
 
 </details>
 
@@ -76,11 +76,11 @@ Voraussetzung für eine hohe Wiederverwendbarkeit ist nebst der zuvor aufgeführ
 
 **Schlechtes Beispiel**
 
-![image.png](uploads/dff566207ca729ee02a8eab0c104e1cc/image.png)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/173d7fc3-6cbb-4488-8390-d11870b15199)
 
 **Gutes Beispiel**
 
-![image.png](uploads/2369eedbe9b1ae3871b2a322cd7fbe90/image.png)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/46acc13b-ed0d-4812-aae6-9d1bae9d8677)
 
 Durch diese Aufteilung bleibt jede Datei in sich beständig, auch wenn neue Jahresstände dazukommen. Dies erleichtert die Verarbeitung der zur Verfügung stehenden Daten.
 </details>
@@ -94,7 +94,7 @@ Sachdaten sollten für OGD nach dem Prinzip "[tidy data](https://cran.r-project.
 <details>
 <summary>
 
-**Pro Variable eine Spalte**
+### Pro Variable eine Spalte
 
 </summary>
 Keine Spalten-Hierarchien, also keine miteinander zusammengeführten Zellen (z.B. um Ober- und Unterkategorien zu repräsentieren), sondern Oberkategorien in einer ersten Spalte, Unterkategorien in einer zweiten Spalte.
@@ -124,7 +124,7 @@ Dabei spielt es keine Rolle, wenn man in der Fensteransicht nicht mehr alle Vari
 <details>
 <summary>
 
-**Pro Beobachtung eine Zeile**
+### Pro Beobachtung eine Zeile
 
 </summary>
 
@@ -140,7 +140,7 @@ Dabei spielt es keine Rolle, wenn man in der Fensteransicht nicht mehr alle Vari
 <details>
 <summary>
 
-**Pro Wert eine Zelle**
+### Pro Wert eine Zelle
 
 </summary>
 Alle Zellen einer Spalte haben dasselbe Daten-Format. Die häufigsten sind:
@@ -157,7 +157,7 @@ Alle Zellen einer Spalte haben dasselbe Daten-Format. Die häufigsten sind:
 <details>
 <summary>
 
-**1. Text**
+### 1. Text
 
 </summary>
  Werte mit Daten-Format Text, die Kommas enthalten, klammern wir zwingend mittels Anführungs- und Schlusszeichen ein (z.B. "Französisch, Deutsch"). Dies ist wichtig, damit diese Textinhalte (in der Fachsprache bezeichnet als String bzw. Zeichenkette) trotz Leerzeichen oder Kommas als zusammengehörend interpretiert werden.
@@ -166,7 +166,7 @@ Alle Zellen einer Spalte haben dasselbe Daten-Format. Die häufigsten sind:
 <details>
 <summary>
 
-**2. Zahl**
+### 2. Zahl
 
 </summary>
 
@@ -180,7 +180,7 @@ Alle Zellen einer Spalte haben dasselbe Daten-Format. Die häufigsten sind:
 <details>
 <summary>
 
-**3. Datum**
+### 3. Datum
 
 </summary>
  Werte mit Daten-Format Datum geben wir nicht als Zeichenketten (z.B. 24. Dez. 2021) an, sondern verwenden den internationalen Standard ISO 8601: YYYY-MM-DD (z.B. 2021-12-24).
@@ -189,7 +189,7 @@ Alle Zellen einer Spalte haben dasselbe Daten-Format. Die häufigsten sind:
 <details>
 <summary>
 
-**4. Uhrzeit**
+### 4. Uhrzeit
 
 </summary>
  Werte mit Daten-Format Uhrzeit geben wir dem internationalen Standard ISO 8601 gemäss an als hh:mm:ss.Wir verwenden die Zeitzone UTC+1: YYYY-MM-DDThh:mm:ssTZD (z.B. 2021-12-24T19:20:30+01:00).
@@ -198,7 +198,7 @@ Alle Zellen einer Spalte haben dasselbe Daten-Format. Die häufigsten sind:
 <details>
 <summary>
 
-**5. URL**
+### 5. URL
 
 </summary>
  Werte mit Daten-Format URL schreiben wir standardmässig aufrufbar aus im Format https://....

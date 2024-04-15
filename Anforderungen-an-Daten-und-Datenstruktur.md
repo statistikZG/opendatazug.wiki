@@ -212,7 +212,6 @@ Geodaten werden wenn immer möglich in den folgenden Datenformaten publiziert
 |-------------|------|
 | gpkg | CH1903+ / LV95 (EPSG:2056) |
 | geojson | WGS84 (EPSG:4326) |
-| dxf | CH1903+ / LV95 (EPSG:2056) |
 | WMS / WFS / WMTS | CH1903+ / LV95 (EPSG:2056) |
 
 Im Übrigen folgen Geodaten den etablierten Geodatenstandards.

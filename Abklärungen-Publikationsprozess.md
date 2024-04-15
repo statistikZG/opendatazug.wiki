@@ -85,7 +85,7 @@ Falls es sich um besonders schützenswerten Personendaten handelt, muss geprüft
 <details>
 <summary>
 
-### 7. Wurden die Urheberrechte Dritter abgetreten und wurde auf die Persönlichkeitsrechte verzichtet?
+### 7. Wurden die Urheberrechte Dritter abgetreten / wurde auf Persönlichkeitsrechte verzichtet?
 
 </summary>
  In seltenen Fällen können Urheberrechte von Dritten oder von Arbeitnehmenden der Veröffentlichung von Inhalten entgegenstehen. Die Verwaltung kann die Datensätze in diesem Fall nur als OGD freigeben, wenn die daran bestehenden Urheberrechte mittels vertraglicher Verpflichtung abgetreten wurden. In der vertraglichen Verpflichtung muss ebenfalls geregelt werden, dass der Urheber oder die Urheberin auf ihre Persönlichkeitsrechte verzichtet. Nur so fällt die Pflicht der Quellenangabe weg und der Urheber oder die Urheberin muss nicht genannt werden.

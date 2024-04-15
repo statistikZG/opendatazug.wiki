@@ -76,7 +76,8 @@ Fülle nun die Eingabemaske "Empfohlen" Schritt für Schritt aus. Die mit einem 
 
 Zum bereits erfassten Metadatensatz können unter "Distributionen" eine oder mehrere Dateien hinzugefügt werden. ![image](https://github.com/statistikZG/opendatazug/assets/58164485/3ff87e05-1b16-4ee9-8bd3-478cce214392)
 
-In der nun geöffneten Eingabemaske wählst Du wiederum die "Empfohlen"-Angabe. Nun kann unter "Datei" eine Datei hochgeladen oder unter "Webadresse" eine URL zu einer Datei angegeben werden. Anschliessend füllst Du die Eingabemaske Schritt für Schritt aus und speicherst die Eingaben.Gib der Download-Datei einen passenden Namen. Wenn in den meisten Fällen kann derselbe Name verwendet werden, der bereits für den Metadatensatz verwendet wurde.
+In der nun geöffneten Eingabemaske wählst Du wiederum die "Empfohlen"-Angabe. Nun kann unter "Datei" eine Datei hochgeladen oder unter "Webadresse" eine URL zu einer Datei angegeben werden. Anschliessend füllst Du die Eingabemaske Schritt für Schritt aus und speicherst die Eingaben.
+Gib der Download-Datei einen passenden Namen. Wenn in den meisten Fällen kann derselbe Name verwendet werden, der bereits für den Metadatensatz verwendet wurde.
 
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/88d19953-dc20-4215-9d00-c3e4ce97bbbd)
 
@@ -103,7 +104,8 @@ Um eine Geodaten-Visualisierung zu erstellen, muss vorgängig ein Geodienst (WMS
 
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/870c2779-b4f2-4ed3-ae2a-2ebfd7ee1245)
 
-Anschliessend kann über "Visualisierung" eine Vorschau erstellt werden.Als Titel verwenden wir "Kartenvorschau: \[Thema\]"
+Anschliessend kann über "Visualisierung" eine Vorschau erstellt werden.
+Als Titel verwenden wir "Kartenvorschau: \[Thema\]"
 
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/6668efb3-ed34-45a2-b195-b47a02b12a09)
 
@@ -116,13 +118,15 @@ Im Falle von Sachdaten stehen mehrere Möglichkeiten der Vorschau zur Auswahl:
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/a01dbaff-6921-46e1-828f-b0db51d12621)
 #### Diagramme (Balken / Linien)
 
-Für Diagramme wird angegeben, welche Spalten der Datentabelle (Distribution) als x-Achse und y-Achse agieren sollen.Als Titel verwenden wir "Diagramm: \[Thema\]"
+Für Diagramme wird angegeben, welche Spalten der Datentabelle (Distribution) als x-Achse und y-Achse agieren sollen.
+Als Titel verwenden wir "Diagramm: \[Thema\]"
 
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/a84267f8-a6ae-47ed-8794-068d45745c98)
 
 #### Tabelle
 
-Im Falle der Tabelle wird die Datentabelle direkt als tabellarische Datenvorschau verwendet.Als Titel verwenden wir "Tabelle: \[Thema\]"
+Im Falle der Tabelle wird die Datentabelle direkt als tabellarische Datenvorschau verwendet. 
+Als Titel verwenden wir "Tabelle: \[Thema\]"
 
 **Wir empfehlen für Sachdaten mindestens die Tabellenvorschau zu erstellen, wo sinnvoll ergänzt durch ein aussagekräftiges Diagramm.**
 

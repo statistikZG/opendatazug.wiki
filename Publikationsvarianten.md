@@ -1,0 +1,31 @@
+Die schlussendlich als OGD-Datensätze auf dem OGD-Katalog publizierten Dateien können auf zwei unterschiedliche Arten bereitgestellt werden:
+
+1. **Dateiupload** auf den OGD-Katalog (Datei ist auf dem Datenkatalog gespeichert)
+2. **Verlinkung** mit Download-Link auf dem OGD-Katalog (Datei liegt auf anderem System)
+
+Das Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist [hier](https://repo.zg.ch/stat/entryscape/-/wikis/Anwenderhandbuch-OGD-Katalog-Entryscape#distributionen-erfassen) ausführlich Schritt-für-Schritt beschrieben.
+
+<details>
+<summary>
+
+## Dateiupload
+
+</summary>
+Ein Dateiupload kann sowohl manuell über die Eingabemaske "Distribution" im Datenkatalog erfolgen, als auch über die Schnittstelle (API) automatisiert werden. Gerade bei selten aktualisierten oder bloss einmalig hochgeladenen Dateien bietet sich der manuelle Upload durch seine Einfachheit an.
+
+Werden Dateien aber regelmässig (täglich bis monatlich) aktualisiert, ist das Einrichten einer Automatisierung sinnvoll. (Hierbei sind wir gerne behilflich. Bitte wende Dich dazu an opendata@zg.ch)
+
+Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus dem Internet zugänglich machen kann,
+</details>
+
+<details>
+<summary>
+
+## Verlinkung
+
+</summary>
+Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus dem Internet zugänglich machen kann, empfehlen wir die Variante "Verlinkung".Auf diese Weise entfällt die zusätzliche Komplexität der Schnittstelle und Du brauchst Dich bloss Deinerseits auf Deinem vertrauten System um die Aktualisierung zu kümmern.
+
+**:warning: Wichtig**: der verwendete Link (URL) muss stabil bleiben. Bedenke dies führzeitig bei der Dateibezeichnung.
+
+</details>

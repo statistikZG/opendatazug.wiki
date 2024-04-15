@@ -77,7 +77,7 @@ Fülle nun die Eingabemaske "Empfohlen" Schritt für Schritt aus. Die mit einem 
 Zum bereits erfassten Metadatensatz können unter "Distributionen" eine oder mehrere Dateien hinzugefügt werden. ![image](https://github.com/statistikZG/opendatazug/assets/58164485/3ff87e05-1b16-4ee9-8bd3-478cce214392)
 
 In der nun geöffneten Eingabemaske wählst Du wiederum die "Empfohlen"-Angabe. Nun kann unter "Datei" eine Datei hochgeladen oder unter "Webadresse" eine URL zu einer Datei angegeben werden. Anschliessend füllst Du die Eingabemaske Schritt für Schritt aus und speicherst die Eingaben.
-Gib der Download-Datei einen passenden Namen. In den meisten Fällen kann derselbe Name verwendet werden, der bereits für den Metadatensatz verwendet wurde.
+Gib der Download-Datei einen passenden Namen. In den meisten Fällen kann derselbe Name verwendet werden, der bereits für den Metadatensatz verwendet wurde. (siehe auch [Erläuterungen zur Dateibenennung](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur#dateibenennung))
 
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/88d19953-dc20-4215-9d00-c3e4ce97bbbd)
 

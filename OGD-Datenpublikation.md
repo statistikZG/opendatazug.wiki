@@ -1,4 +1,4 @@
-Schön, dass Du Dich entschieden hast, einen Beitrag zu Open Data Zug zu leisten. Wir von der Fachstelle Statistik des Kantons Zug publizieren im Auftrag des Kantons sowie seinen Gemeinden offen zugängliche Verwaltungsdaten nach OGD-Prinzipien.
+Schön, dass Du Dich entschieden hast, einen Beitrag zu Open Data Zug zu leisten. Wir von der Fachstelle Statistik des Kantons Zug publizieren im Auftrag des Kantons sowie seiner Gemeinden offen zugängliche Verwaltungsdaten nach OGD-Prinzipien.
 
 Diese Seite fasst die wichtigsten Informationen für Dich zusammen. Weiterführende Dokumente, Hilfeseiten und Checklisten sind jeweils im Text verlinkt.
 

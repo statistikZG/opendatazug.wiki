@@ -27,7 +27,7 @@ Basierend auf diesem Dateninventar können anschliessend die weiteren Schritte a
 
 </summary>
 
-Anhand des zuvor erstellten Dateninventars prüfen wir nun gemeinsam, welche Daten wir veröffentlichen wollen und dürfen [Checkliste](https://github.com/statistikZG/opendatazug/wiki/Abkl%C3%A4rungen-Publikationsprozess).
+Anhand des zuvor erstellten Dateninventars prüfen wir nun gemeinsam, welche Daten wir veröffentlichen wollen und dürfen. [Checkliste](https://github.com/statistikZG/opendatazug/wiki/Abkl%C3%A4rungen-Publikationsprozess)
 
 Es resultiert auf diesem Wege eine Kandidatenliste mit potenziellen OGD-Datensätzen.
 </details>
@@ -39,7 +39,7 @@ Es resultiert auf diesem Wege eine Kandidatenliste mit potenziellen OGD-Datensä
 
 </summary>
 
-Für die im Dateninventar identifizierten OGD-Kandidaten schauen wir uns nun an, ob und wie die Daten sich mit vertretbarem Aufwand in der erforderlichen Datenstruktur aufbereiten lassen [Checkliste](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur).
+Für die im Dateninventar identifizierten OGD-Kandidaten schauen wir uns nun an, ob und wie die Daten sich mit vertretbarem Aufwand in der erforderlichen Datenstruktur aufbereiten lassen. [Checkliste](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur)
 
 So erhalten wir eine Liste mit Daten, die wir sowohl veröffentliche _dürfen_, wie auch veröffentlich _können_.
 

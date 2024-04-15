@@ -67,7 +67,7 @@ Falls es sich um besonders schützenswerten Personendaten handelt, muss geprüft
 <details>
 <summary>
 
-### 5. Erlaubt ein Gesetz im formellen Sinn die Publikation der besonders schützenswerten Personendaten?
+### 5. Erlaubt ein Gesetz die Publikation der besonders schützenswerten Personendaten?
 
 </summary>
  Liegen besonders schützenswerte Personendaten vor, muss die Publikation der Daten gemäss Art. 17 Abs. 2 DSG in einem Gesetz im formellen Sinn vorgesehen sein. Liegt für die Publikation der Personendaten ein Gesetz im formellen Sinn vor, so ist zu fragen, ob es die Publikation der betreffenden Personendaten zwingend vorsieht oder ob es der Verwaltung ein Ermessen einräumt, zu publizieren oder nicht. Besteht ein Ermessensspielraum, so ist bei jedem Datensatz einzeln zu prüfen, ob die Publikation der Daten verhältnismässig ist, um das damit angestrebte Ziel zu erreichen (Art. 4 Abs. 2 DSG).Genügt die gesetzliche Grundlage nicht, so können die Daten nur als OGD publiziert werden, wenn sie zuverlässig anonymisiert werden.
@@ -85,7 +85,7 @@ Falls es sich um besonders schützenswerten Personendaten handelt, muss geprüft
 <details>
 <summary>
 
-### 7. Wurden die Urheberrechte Dritter an uns abgetreten und wurde auf die Persönlichkeitsrechte verzichtet?
+### 7. Wurden die Urheberrechte Dritter abgetreten und wurde auf die Persönlichkeitsrechte verzichtet?
 
 </summary>
  In seltenen Fällen können Urheberrechte von Dritten oder von Arbeitnehmenden der Veröffentlichung von Inhalten entgegenstehen. Die Verwaltung kann die Datensätze in diesem Fall nur als OGD freigeben, wenn die daran bestehenden Urheberrechte mittels vertraglicher Verpflichtung abgetreten wurden. In der vertraglichen Verpflichtung muss ebenfalls geregelt werden, dass der Urheber oder die Urheberin auf ihre Persönlichkeitsrechte verzichtet. Nur so fällt die Pflicht der Quellenangabe weg und der Urheber oder die Urheberin muss nicht genannt werden.

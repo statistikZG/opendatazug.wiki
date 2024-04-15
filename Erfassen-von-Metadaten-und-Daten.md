@@ -142,7 +142,7 @@ Im Falle der Tabelle wird die Datentabelle direkt als tabellarische Datenvorscha
 
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/f441d95e-d403-4dca-a6e9-c9c6f83c8711)
 
-Zur abschliessenden Publikation wird auf der Seite des Datensatzes der Status auf "veröffentlicht" gewechselt. ![image](https://github.com/statistikZG/opendatazug/assets/58164485/c25a334d-c798-41a1-a9e5-c8f03bdb71ce) ![image](https://github.com/statistikZG/opendatazug/assets/58164485/fd1f4737-bf3b-4f89-8902-3e89468c50de)
+Sobald Du mit den Metadatensatz samt seinen Distributionen zufrieden bist und den Stand für publikationswürdig erachtest, informierst Du Open Data Zug. Wir können anschliessend den Status auf "publiziert" ändern. Ab diesem Zeitpunkt ist der Datensatz für alle im Internet auf dem kantonalen OGD-Katalog sichtbar.
 
 </details>
 

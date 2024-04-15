@@ -1,0 +1,166 @@
+Im OGD-Katalog werden Datensätze erfasst, beschrieben und publiziert. Der Katalog soll die Daten sichtbar und auffindbar machen. Im Datenkatalog werden **Datensätze** und **Distributionen** unterschieden. Ein Datensatz ist eine zusammengehörende Sammlung von Daten - z.B. Daten einer Erhebung aus verschiedenen Jahren und beinhaltet:
+
+* **Metadaten**, welche den Datensatz beschreiben.
+* **Distributionen**, welche die eigentlichen Dateien enthalten. Beispiele für eine Distribution: Ein File, welches im OGD-Katalog gespeichert ist; ein Link zu einem File irgendwo im Web. Distributionen können verschiedene Formate ausweisen, bspw. csv, json, etc.
+
+Diese Dokumentation soll Dich dabei anleiten, Metadaten und Distributionen im Zuger OGD-Katalog zu erfassen und zu publizieren. Sie stützt sich auf die <a href="https://docs.entryscape.com/en/catalog/" target="_blank">offizielle Entryscape-Doku</a> der Firma Metasolutions. Die entsprechenden Kapitel sind jeweils verlinkt.
+
+
+<details open>
+<summary>
+
+## Im OGD-Katalog anmelden
+
+</summary>
+
+Gehe auf data.zg.ch und melde Dich mit den Dir zur Verfügung gestellten Login-Credentials ein.
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/01afd9f4-8369-43bf-a85d-0b45061e99ad)
+
+
+Du gelangst auf die Startseite mit der Auswahl
+
+- Kataloge
+- Suche
+- Dokumentation
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/e2b34f63-2a94-4562-8367-872fd77854bb)
+
+Unter "Kataloge" findest Du sämtliche Kataloge, auf die Du berechtigt bist (in diesem Beispiel "Sandbox Katalog"). ![image](https://github.com/statistikZG/opendatazug/assets/58164485/d06b3abe-c1d7-47f7-8041-d9c9a30ba709)
+
+Auf folgende Rubriken werden in der Folge näher eingegangen:
+
+- Vorschläge
+- Datensätze
+- Statistik
+
+## Vorschläge
+
+Hier können Vorschläge für konkrete Datensätze erfasst werden, die zu einem späteren Zeitpunkt als OGD publiziert werden sollen. ![image](https://github.com/statistikZG/opendatazug/assets/58164485/55fcc820-a35a-419e-b643-b361cb8d7c0d) Die Checkliste enthält die zentralen Punkte, die im Vorfeld einer Publikation abzuklären sind (jene mit rotem Ausrufezeichen sind zwingend). Sobald alle Pflichtfelder abgearbeitet wurden, ändert der Balken seine Farbe auf grün, nun kann der Datensatz erfasst werden.
+
+</details>
+
+<details open>
+<summary>
+
+## Metadaten erfassen ("Datensätze")
+
+</summary>
+
+![image.png](uploads/25a953600f05ea46215a55982f0fd8ce/image.png)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/datasets/#datasets-and-distributions)
+
+Klicke unter "Vorschläge" auf den gewünschten Datensatz. Nun öffnest Du mit Klick auf "Datensatz erstellen" eine neue Erfassungsmaske.
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/0f513d44-27b2-4cd8-a27b-9165a1934876)
+
+Wenn Du Dir über die nötigen Abklärungen im Klaren bist und sie mit gutem Gewissen beantworten kannst, also die Checkliste nicht benötigst, kannst Du die Erfassungsmaske auch direkt unter "Datensätze" öffnen.
+
+**Wir empfehlen den Weg über "Vorschläge" und die enthaltene Checkliste. Dies hilft sicherzustellen, dass sämtliche Aspekte abgeklärt wurden.**
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/e100807c-34b0-460b-94f3-fc763b1db2f0)
+
+Fülle nun die Eingabemaske "Empfohlen" Schritt für Schritt aus. Die mit einem \* gekennzeichneten Felder enthalten Pflichtangaben.
+
+(<a href="https://repo.zg.ch/stat/entryscape/-/wikis/Metadaten:-Felder-und-ihre-Bedeutung" target="_blank">Erläuterungen Metadaten-Felder</a>)
+
+</details>
+
+**"IDENTIFIKATOR" SPÄTER AUSFÜHREN, PROZESS MUSS NOCH GEKLÄRT WERDEN**
+
+<details open>
+<summary>
+
+## Distributionen erfassen
+
+</summary>
+
+![image.png](uploads/25a953600f05ea46215a55982f0fd8ce/image.png)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/datasets/#distributions)
+
+Zum bereits erfassten Metadatensatz können unter "Distributionen" eine oder mehrere Dateien hinzugefügt werden. ![image](https://github.com/statistikZG/opendatazug/assets/58164485/3ff87e05-1b16-4ee9-8bd3-478cce214392)
+
+In der nun geöffneten Eingabemaske wählst Du wiederum die "Empfohlen"-Angabe. Nun kann unter "Datei" eine Datei hochgeladen oder unter "Webadresse" eine URL zu einer Datei angegeben werden. Anschliessend füllst Du die Eingabemaske Schritt für Schritt aus und speicherst die Eingaben.Gib der Download-Datei einen passenden Namen. Wenn in den meisten Fällen kann derselbe Name verwendet werden, der bereits für den Metadatensatz verwendet wurde.
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/88d19953-dc20-4215-9d00-c3e4ce97bbbd)
+
+Die Datei wird nun als Distribution dem Datensatz hinzugefügt.
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/9ad69696-de88-4f58-b857-d7cf760e782b)
+
+</details>
+
+<details open>
+<summary>
+
+## Visualisierungen erstellen
+
+</summary>
+
+![image.png](uploads/25a953600f05ea46215a55982f0fd8ce/image.png)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/datasets/#visualizations)
+
+Sowohl für Geodaten wie auch für Sachdaten können Visualisierungen im Sinne einer Vorschau erstellt werden. Vorschauen erleichtern das Verstehen des Dateiinhalts, da die User bereits ohne vorgängigen Dateidownload einen visuellen Vorgeschmack über den Inhalt erhalten.
+
+### Fall GEODATEN
+
+Um eine Geodaten-Visualisierung zu erstellen, muss vorgängig ein Geodienst (WMS) erfasst werden.
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/870c2779-b4f2-4ed3-ae2a-2ebfd7ee1245)
+
+Anschliessend kann über "Visualisierung" eine Vorschau erstellt werden.Als Titel verwenden wir "Kartenvorschau: \[Thema\]"
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/6668efb3-ed34-45a2-b195-b47a02b12a09)
+
+### Fall SACHDATEN
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/6f87d9ba-2cc6-4da3-a5ae-87c8b3da044f)
+
+Im Falle von Sachdaten stehen mehrere Möglichkeiten der Vorschau zur Auswahl:
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/a01dbaff-6921-46e1-828f-b0db51d12621)
+#### Diagramme (Balken / Linien)
+
+Für Diagramme wird angegeben, welche Spalten der Datentabelle (Distribution) als x-Achse und y-Achse agieren sollen.Als Titel verwenden wir "Diagramm: \[Thema\]"
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/a84267f8-a6ae-47ed-8794-068d45745c98)
+
+#### Tabelle
+
+Im Falle der Tabelle wird die Datentabelle direkt als tabellarische Datenvorschau verwendet.Als Titel verwenden wir "Tabelle: \[Thema\]"
+
+**Wir empfehlen für Sachdaten mindestens die Tabellenvorschau zu erstellen, wo sinnvoll ergänzt durch ein aussagekräftiges Diagramm.**
+
+</details>
+
+<details open>
+<summary>
+
+## Datensatz publizieren
+
+</summary>
+
+![image.png](uploads/25a953600f05ea46215a55982f0fd8ce/image.png)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/datasets/#publish)
+
+Über "Voransicht" kann jederzeit geprüft werden, wie ein Datensatz im OGD-Katalog später angezeigt werden wird. Wir empfehlen, dies vor der abschliessenden Publikation durchzugehen.
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/f441d95e-d403-4dca-a6e9-c9c6f83c8711)
+
+Zur abschliessenden Publikation wird auf der Seite des Datensatzes der Status auf "veröffentlicht" gewechselt. ![image](https://github.com/statistikZG/opendatazug/assets/58164485/c25a334d-c798-41a1-a9e5-c8f03bdb71ce) ![image](https://github.com/statistikZG/opendatazug/assets/58164485/fd1f4737-bf3b-4f89-8902-3e89468c50de)
+
+</details>
+
+<details open>
+<summary>
+
+## Statistik
+
+</summary>
+
+![image.png](uploads/25a953600f05ea46215a55982f0fd8ce/image.png)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/statistics/#statistics)
+
+Unter "Statistik" können Zugriffe auf den jeweiligen Datenkatalog und einzelne enthaltene Datensätze eingesehen werden. Nebst einer zeitlichen Filterung kann auch die Art des Zugriffsziels spezifiziert werden:
+
+* Dateien
+* Dokumente
+* API-Aufrufe
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/cbad95f7-6356-4199-a255-93d32291c134)
+
+</details>
+

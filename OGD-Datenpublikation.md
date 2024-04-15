@@ -27,7 +27,7 @@ Basierend auf diesem Dateninventar können anschliessend die weiteren Schritte a
 
 </summary>
 
-Anhand des zuvor erstellten Dateninventars prüfen wir nun gemeinsam, welche Daten wir veröffentlichen wollen und dürfen [Checkliste](https://repo.zg.ch/stat/entryscape/-/wikis/Abkl%C3%A4rungen-Publikationsprozess).
+Anhand des zuvor erstellten Dateninventars prüfen wir nun gemeinsam, welche Daten wir veröffentlichen wollen und dürfen [Checkliste](https://github.com/statistikZG/opendatazug/wiki/Abkl%C3%A4rungen-Publikationsprozess).
 
 Es resultiert auf diesem Wege eine Kandidatenliste mit potenziellen OGD-Datensätzen.
 </details>
@@ -39,7 +39,7 @@ Es resultiert auf diesem Wege eine Kandidatenliste mit potenziellen OGD-Datensä
 
 </summary>
 
-Für die im Dateninventar identifizierten OGD-Kandidaten schauen wir uns nun an, ob und wie die Daten sich mit vertretbarem Aufwand in der erforderlichen Datenstruktur aufbereiten lassen [Checkliste](https://repo.zg.ch/stat/entryscape/-/wikis/Anforderungen-an-Daten-und-Datenstruktur).
+Für die im Dateninventar identifizierten OGD-Kandidaten schauen wir uns nun an, ob und wie die Daten sich mit vertretbarem Aufwand in der erforderlichen Datenstruktur aufbereiten lassen [Checkliste](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur).
 
 So erhalten wir eine Liste mit Daten, die wir sowohl veröffentliche _dürfen_, wie auch veröffentlich _können_.
 
@@ -60,7 +60,7 @@ Nun erfasst Du für jeden zu publizierenden Datensatz Metadaten. Hierfür bietet
 
 Kurz gesagt, es geht darum, dem User möglichst viele Kontextinformationen darzulegen.
 
-([Anleitung Metadaten erfassen](https://repo.zg.ch/stat/entryscape/-/wikis/Erfassen-von-Metadaten-und-Daten#metadaten-erfassen-datens%C3%A4tze))
+([Anleitung Metadaten erfassen](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#metadaten-erfassen-datens%C3%A4tze))
 
 </details>
 
@@ -71,11 +71,11 @@ Kurz gesagt, es geht darum, dem User möglichst viele Kontextinformationen darzu
 
 </summary>
 
-Zu den erfassten Metadaten fügst Du nun das Herzstück, die aufbereiteten Dateien, als sogenannte "Distributionen" hinzu. Folge dazu den Vorgaben in [Anforderungen an Daten und Datenstruktur](https://repo.zg.ch/stat/entryscape/-/wikis/Anforderungen-an-Daten-und-Datenstruktur).
+Zu den erfassten Metadaten fügst Du nun das Herzstück, die aufbereiteten Dateien, als sogenannte "Distributionen" hinzu. Folge dazu den Vorgaben in [Anforderungen an Daten und Datenstruktur](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur).
 
-Unter [Publikationsvarianten](https://repo.zg.ch/stat/entryscape/-/wikis/Publikationsvarianten) wird detailliert ausgeführt, welche Möglichkeiten zur Datenpublikation bestehen und was es dabei zu beachten gilt.
+Unter [Publikationsvarianten](https://github.com/statistikZG/opendatazug/wiki/Publikationsvarianten) wird detailliert ausgeführt, welche Möglichkeiten zur Datenpublikation bestehen und was es dabei zu beachten gilt.
 
-Das konkrete Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist unter [Distributionen erfassen](https://repo.zg.ch/stat/entryscape/-/wikis/Erfassen-von-Metadaten-und-Daten#distributionen-erfassen) ausführlich Schritt-für-Schritt beschrieben.
+Das konkrete Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist unter [Distributionen erfassen](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#distributionen-erfassen) ausführlich Schritt-für-Schritt beschrieben.
 
 </details>
 
@@ -87,7 +87,7 @@ Das konkrete Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist
 </summary>
 Visualisierungen bieten ergänzend zu Metadaten die Möglichkeit, dem User visuell, im Sinne einer Vorschau, einen Einblick in die Daten zu verschaffen. Mitunter kann es für viele Fragestellungen bereits ausreichend sein, eine Vorschau zu konsultieren und die effektive Datei muss gar nicht erst heruntergeladen werden. So kann der User noch schneller bedient werden.Wir empfehlen, mindestens eine Visualisierung pro Datensatz zu erstellen.
 
-Wie eine Visualisierung erstellt wird, erfährst Du unter [Visualisierung erstellen](https://repo.zg.ch/stat/entryscape/-/wikis/Erfassen-von-Metadaten-und-Daten#visualisierungen-erstellen).
+Wie eine Visualisierung erstellt wird, erfährst Du unter [Visualisierung erstellen](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#visualisierungen-erstellen).
 
 </details>
 

@@ -1,1 +1,1 @@
-**Open Data Zug**, Fachstelle für Statistik &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;opendata@zg.ch
+**Open Data Zug**, Fachstelle für Statistik - opendata@zg.ch

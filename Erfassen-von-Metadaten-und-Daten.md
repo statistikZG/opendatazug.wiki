@@ -59,7 +59,7 @@ Wenn Du Dir über die nötigen Abklärungen im Klaren bist und sie mit gutem Gew
 
 Fülle nun die Eingabemaske "Empfohlen" Schritt für Schritt aus. Die mit einem \* gekennzeichneten Felder enthalten Pflichtangaben.
 
-(<a href="https://repo.zg.ch/stat/entryscape/-/wikis/Metadaten:-Felder-und-ihre-Bedeutung" target="_blank">Erläuterungen Metadaten-Felder</a>)
+(<a href="https://github.com/statistikZG/opendatazug/wiki/Metadaten:-Felder-und-ihre-Bedeutung" target="_blank">Erläuterungen Metadaten-Felder</a>)
 
 </details>
 

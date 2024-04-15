@@ -45,7 +45,7 @@ Hier können Vorschläge für konkrete Datensätze erfasst werden, die zu einem 
 
 </summary>
 
-![image.png](uploads/25a953600f05ea46215a55982f0fd8ce/image.png)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/datasets/#datasets-and-distributions)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/6e3f4deb-6ddc-4593-9b89-5fd9fd98e1f0)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/datasets/#datasets-and-distributions)
 
 Klicke unter "Vorschläge" auf den gewünschten Datensatz. Nun öffnest Du mit Klick auf "Datensatz erstellen" eine neue Erfassungsmaske.
 
@@ -72,7 +72,7 @@ Fülle nun die Eingabemaske "Empfohlen" Schritt für Schritt aus. Die mit einem 
 
 </summary>
 
-![image.png](uploads/25a953600f05ea46215a55982f0fd8ce/image.png)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/datasets/#distributions)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/375926ec-6070-40b1-b6cf-730ec45cf5ae)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/datasets/#distributions)
 
 Zum bereits erfassten Metadatensatz können unter "Distributionen" eine oder mehrere Dateien hinzugefügt werden. ![image](https://github.com/statistikZG/opendatazug/assets/58164485/3ff87e05-1b16-4ee9-8bd3-478cce214392)
 
@@ -93,7 +93,7 @@ Die Datei wird nun als Distribution dem Datensatz hinzugefügt.
 
 </summary>
 
-![image.png](uploads/25a953600f05ea46215a55982f0fd8ce/image.png)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/datasets/#visualizations)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/10bd4317-115c-4c01-a7e6-2c630c069099)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/datasets/#visualizations)
 
 Sowohl für Geodaten wie auch für Sachdaten können Visualisierungen im Sinne einer Vorschau erstellt werden. Vorschauen erleichtern das Verstehen des Dateiinhalts, da die User bereits ohne vorgängigen Dateidownload einen visuellen Vorgeschmack über den Inhalt erhalten.
 
@@ -135,7 +135,7 @@ Im Falle der Tabelle wird die Datentabelle direkt als tabellarische Datenvorscha
 
 </summary>
 
-![image.png](uploads/25a953600f05ea46215a55982f0fd8ce/image.png)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/datasets/#publish)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/85101649-748f-4dfc-a60d-1e074a581f5a)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/datasets/#publish)
 
 Über "Voransicht" kann jederzeit geprüft werden, wie ein Datensatz im OGD-Katalog später angezeigt werden wird. Wir empfehlen, dies vor der abschliessenden Publikation durchzugehen.
 
@@ -152,7 +152,7 @@ Zur abschliessenden Publikation wird auf der Seite des Datensatzes der Status au
 
 </summary>
 
-![image.png](uploads/25a953600f05ea46215a55982f0fd8ce/image.png)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/statistics/#statistics)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/4639894f-5791-4105-9c6c-04aaf96fd3f2)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/statistics/#statistics)
 
 Unter "Statistik" können Zugriffe auf den jeweiligen Datenkatalog und einzelne enthaltene Datensätze eingesehen werden. Nebst einer zeitlichen Filterung kann auch die Art des Zugriffsziels spezifiziert werden:
 

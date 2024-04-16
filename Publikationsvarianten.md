@@ -24,8 +24,11 @@ Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus
 ## Verlinkung
 
 </summary>
-Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus dem Internet zugänglich machen kann, empfehlen wir die Variante "Verlinkung".Auf diese Weise entfällt die zusätzliche Komplexität der Schnittstelle und Du brauchst Dich bloss Deinerseits auf Deinem vertrauten System um die Aktualisierung zu kümmern.
+Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus dem Internet zugänglich machen kann, empfehlen wir die Variante "Verlinkung". Auf diese Weise entfällt die zusätzliche Komplexität der Schnittstelle und Du brauchst Dich bloss Deinerseits auf Deinem vertrauten System um die Aktualisierung zu kümmern.
 
-**:warning: Wichtig**: der verwendete Link (URL) muss stabil bleiben. Bedenke dies führzeitig bei der Dateibezeichnung.
+**:warning: Wichtig**: der verwendete Link (URL) muss
+* direkt auf die Download-Datei zeigen (nicht auf eine Website). Ein Klick auf diesen Link sollte also direkt den Download starten.
+* stabil bleiben. Bedenke dies führzeitig bei der Dateibezeichnung.
+
 
 </details>

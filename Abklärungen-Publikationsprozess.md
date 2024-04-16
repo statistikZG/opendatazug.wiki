@@ -14,7 +14,7 @@ Für die Publikation einer Datei als Open Government Data, sind einige Vorabklä
 Bei Fragen und Unklarheiten steht die Fachstelle Statistik gerne zur Verfügung.
 
 ## Prüfschritte
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/0d82e975-2313-48d8-86cb-47a780cc3102)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/8f9ff708-1fc6-4922-9484-84a00fa263d6)
 
 <details>
 <summary>

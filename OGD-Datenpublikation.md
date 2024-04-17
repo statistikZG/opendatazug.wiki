@@ -31,7 +31,8 @@ Basierend auf diesem Dateninventar können anschliessend die weiteren Schritte a
 
 </summary>
 
-Anhand des zuvor erstellten Dateninventars prüfen wir nun gemeinsam, welche Daten wir veröffentlichen _wollen_ und _dürfen_. [Checkliste](https://github.com/statistikZG/opendatazug/wiki/Abkl%C3%A4rungen-Publikationsprozess)
+Anhand des zuvor erstellten Dateninventars prüfen wir nun gemeinsam, welche Daten wir veröffentlichen _wollen_ und _dürfen_.
+[:arrow_forward: Checkliste](https://github.com/statistikZG/opendatazug/wiki/Abkl%C3%A4rungen-Publikationsprozess)
 
 Es resultiert auf diesem Wege eine Kandidatenliste mit potenziellen OGD-Datensätzen.
 <table>
@@ -51,7 +52,8 @@ Es resultiert auf diesem Wege eine Kandidatenliste mit potenziellen OGD-Datensä
 
 </summary>
 
-Für die im Dateninventar identifizierten OGD-Kandidaten schauen wir uns nun an, ob und wie die Daten sich mit vertretbarem Aufwand in der erforderlichen Datenstruktur aufbereiten lassen. [Checkliste](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur)
+Für die im Dateninventar identifizierten OGD-Kandidaten schauen wir uns nun an, ob und wie die Daten sich mit vertretbarem Aufwand in der erforderlichen Datenstruktur aufbereiten lassen. 
+[:arrow_forward: Checkliste](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur)
 
 So erhalten wir eine Liste mit Daten, die wir sowohl veröffentliche _dürfen_, wie auch veröffentlich _können_.
 
@@ -73,7 +75,7 @@ Nun erfasst Du für jeden zu publizierenden Datensatz Metadaten. Hierfür bietet
 
 Kurz gesagt, es geht darum, dem User möglichst viele Kontextinformationen darzulegen.
 
-([Anleitung Metadaten erfassen](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#metadaten-erfassen-datens%C3%A4tze))
+([:arrow_forward: Anleitung Metadaten erfassen](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#metadaten-erfassen-datens%C3%A4tze))
 
 </details>
 
@@ -98,7 +100,7 @@ Das konkrete Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist
 ## Erstellen von Visualisierungen
 
 </summary>
-Visualisierungen bieten ergänzend zu Metadaten die Möglichkeit, dem User visuell, im Sinne einer Vorschau, einen Einblick in die Daten zu verschaffen. Mitunter kann es für viele Fragestellungen bereits ausreichend sein, eine Vorschau zu konsultieren und die effektive Datei muss gar nicht erst heruntergeladen werden. So kann der User noch schneller bedient werden.Wir empfehlen, mindestens eine Visualisierung pro Datensatz zu erstellen.
+Visualisierungen bieten ergänzend zu Metadaten die Möglichkeit, dem User visuell, im Sinne einer Vorschau, einen Einblick in die Daten zu verschaffen. Mitunter kann es für viele Fragestellungen bereits ausreichend sein, eine Vorschau zu konsultieren und die effektive Datei muss gar nicht erst heruntergeladen werden. So kann der User noch schneller bedient werden. Wir empfehlen, mindestens eine Visualisierung pro Datensatz zu erstellen.
 
 Wie eine Visualisierung erstellt wird, erfährst Du unter [Visualisierung erstellen](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#visualisierungen-erstellen).
 

@@ -14,8 +14,7 @@ Für die Publikation einer Datei als Open Government Data, sind einige Vorabklä
 Bei Fragen und Unklarheiten steht die Fachstelle Statistik gerne zur Verfügung.
 
 ## Prüfschritte
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/a03fa46a-020c-4029-a7ff-783912c216fe)
-
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/88480845-bc83-4d04-a80f-1fc5d5b6af82)
 *_**Besonders schützenswerte Personendaten** sind alle Angaben über die religiösen, weltanschaulichen, politischen und berufspolitischen Ansichten oder Tätigkeiten, die Intimsphäre, die Gesundheit, die ethnische Zugehörigkeit, Massnahmen der sozialen Hilfe sowie administrative und strafrechtliche Verfolgungen und Sanktionen. Ebenso fallen darunter biometrische Daten, die mittels technischer Verfahren die eindeutige Identifizierung einer natürlichen Person erlauben, sowie genetische Daten._
 
 <details>

@@ -4,14 +4,6 @@ Diese Seite fasst die wichtigsten Informationen für Dich zusammen. Weiterführe
 
 Bei Fragen kannst Du Dich gerne jederzeit an opendata@zg.ch wenden.
 
-<table>
-<tr>
-<th>
-
-:warning: **Sollten die vorliegenden Daten bereits in einer Form öffentlich sein, beispielsweise in einem Jahresbericht, in Webgrafiken, oder ähnlichem, dürften all diese Prüfungen bereits stattgefunden haben und müssen nicht vertieft abgehandelt werden!**
-</th>
-</tr>
-</table>
 
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/3e45f4f4-9778-4727-a97d-98829dfd248f)
 
@@ -55,6 +47,14 @@ Für die im Dateninventar identifizierten OGD-Kandidaten schauen wir uns nun an,
 
 So erhalten wir eine Liste mit Daten, die wir sowohl veröffentliche _dürfen_, wie auch veröffentlich _können_.
 
+<table>
+<tr>
+<th>
+
+:warning: **Sollten die vorliegenden Daten bereits in einer Form öffentlich sein, beispielsweise in einem Jahresbericht, in Webgrafiken, oder ähnlichem, dürften all diese Prüfungen bereits stattgefunden haben und müssen nicht vertieft abgehandelt werden!**
+</th>
+</tr>
+</table>
 </details>
 
 <details>

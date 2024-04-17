@@ -113,3 +113,5 @@ Falls es sich um besonders schützenswerten Personendaten handelt, muss geprüft
 </details>
 
 :arrow_backward: zurück zum Hauptprozess
+[:arrow_backward: zurück zum Hauptprozess](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)
+https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation

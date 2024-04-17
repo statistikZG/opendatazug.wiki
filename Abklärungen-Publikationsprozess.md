@@ -114,5 +114,4 @@ Falls es sich um besonders schützenswerten Personendaten handelt, muss geprüft
 
 
 ***
-
 [:arrow_backward: zurück zum Hauptprozess](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)

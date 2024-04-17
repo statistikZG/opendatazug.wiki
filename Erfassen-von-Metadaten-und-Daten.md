@@ -59,7 +59,7 @@ Wenn Du Dir über die nötigen Abklärungen im Klaren bist und sie mit gutem Gew
 
 Fülle nun die Eingabemaske "Empfohlen" Schritt für Schritt aus. Die mit einem \* gekennzeichneten Felder enthalten Pflichtangaben.
 
-(<a href="https://github.com/statistikZG/opendatazug/wiki/Metadaten:-Felder-und-ihre-Bedeutung" target="_blank">:arrow_forward: Erläuterungen Metadaten-Felder</a>)
+[:arrow_forward: Erläuterungen Metadaten-Felder](https://github.com/statistikZG/opendatazug/wiki/Metadaten:-Felder-und-ihre-Bedeutung)
 
 </details>
 

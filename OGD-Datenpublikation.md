@@ -75,7 +75,7 @@ Nun erfasst Du für jeden zu publizierenden Datensatz Metadaten. Hierfür bietet
 
 Kurz gesagt, es geht darum, dem User möglichst viele Kontextinformationen darzulegen.
 
-([:arrow_forward: Anleitung Metadaten erfassen](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#metadaten-erfassen-datens%C3%A4tze))
+[:arrow_forward: Anleitung Metadaten erfassen](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#metadaten-erfassen-datens%C3%A4tze)
 
 </details>
 
@@ -86,11 +86,11 @@ Kurz gesagt, es geht darum, dem User möglichst viele Kontextinformationen darzu
 
 </summary>
 
-Zu den erfassten Metadaten fügst Du nun das Herzstück, die aufbereiteten Dateien, als sogenannte "Distributionen" hinzu. Folge dazu den Vorgaben in [Anforderungen an Daten und Datenstruktur](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur).
+Zu den erfassten Metadaten fügst Du nun das Herzstück, die aufbereiteten Dateien, als sogenannte "Distributionen" hinzu. Folge dazu den Vorgaben in [:arrow_forward: Anforderungen an Daten und Datenstruktur](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur).
 
-Unter [Publikationsvarianten](https://github.com/statistikZG/opendatazug/wiki/Publikationsvarianten) wird detailliert ausgeführt, welche Möglichkeiten zur Datenpublikation bestehen und was es dabei zu beachten gilt.
+Unter [:arrow_forward: Publikationsvarianten](https://github.com/statistikZG/opendatazug/wiki/Publikationsvarianten) wird detailliert ausgeführt, welche Möglichkeiten zur Datenpublikation bestehen und was es dabei zu beachten gilt.
 
-Das konkrete Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist unter [Distributionen erfassen](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#distributionen-erfassen) ausführlich Schritt-für-Schritt beschrieben.
+Das konkrete Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist unter [:arrow_forward: Distributionen erfassen](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#distributionen-erfassen) ausführlich Schritt-für-Schritt beschrieben.
 
 </details>
 
@@ -102,7 +102,7 @@ Das konkrete Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist
 </summary>
 Visualisierungen bieten ergänzend zu Metadaten die Möglichkeit, dem User visuell, im Sinne einer Vorschau, einen Einblick in die Daten zu verschaffen. Mitunter kann es für viele Fragestellungen bereits ausreichend sein, eine Vorschau zu konsultieren und die effektive Datei muss gar nicht erst heruntergeladen werden. So kann der User noch schneller bedient werden. Wir empfehlen, mindestens eine Visualisierung pro Datensatz zu erstellen.
 
-Wie eine Visualisierung erstellt wird, erfährst Du unter [Visualisierung erstellen](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#visualisierungen-erstellen).
+Wie eine Visualisierung erstellt wird, erfährst Du unter [:arrow_forward: Visualisierung erstellen](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#visualisierungen-erstellen).
 
 </details>
 

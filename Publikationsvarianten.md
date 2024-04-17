@@ -3,7 +3,7 @@ Die schlussendlich als OGD-Datensätze auf dem OGD-Katalog publizierten Dateien 
 1. **Dateiupload** auf den OGD-Katalog (Datei ist auf dem Datenkatalog gespeichert)
 2. **Verlinkung** mit Download-Link auf dem OGD-Katalog (Datei liegt auf anderem System)
 
-Das Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist [hier](https://repo.zg.ch/stat/entryscape/-/wikis/Anwenderhandbuch-OGD-Katalog-Entryscape#distributionen-erfassen) ausführlich Schritt-für-Schritt beschrieben.
+Das Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist [:arrow_forward: hier](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#distributionen-erfassen) ausführlich Schritt-für-Schritt beschrieben.
 
 <details open>
 <summary>

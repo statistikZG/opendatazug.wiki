@@ -4,6 +4,9 @@ Diese Seite fasst die wichtigsten Informationen für Dich zusammen. Weiterführe
 
 Bei Fragen kannst Du Dich gerne jederzeit an opendata@zg.ch wenden.
 
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/3e45f4f4-9778-4727-a97d-98829dfd248f)
+
+
 <details>
 <summary>
 

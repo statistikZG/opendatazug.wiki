@@ -2,14 +2,7 @@
 
 Für die Publikation einer Datei als Open Government Data, sind einige Vorabklärungen zu treffen um sicherzustellen, dass die rechtlichen und technischen Voraussetzungen erfüllt werden.
 
-<table>
-<tr>
-<th>
 
-:warning: **Sollten die vorliegenden Daten bereits in einer Form öffentlich sein, beispielsweise in einem Jahresbericht, in Webgrafiken, oder ähnlichem, dürften all diese Prüfungen bereits stattgefunden haben und müssen nicht vertieft abgehandelt werden!**
-</th>
-</tr>
-</table>
 
 Bei Fragen und Unklarheiten steht die Fachstelle Statistik gerne zur Verfügung.
 

@@ -23,11 +23,11 @@ Basierend auf diesem Dateninventar können anschliessend die weiteren Schritte a
 <details>
 <summary>
 
-## Auswahl / Priorisierung der zu publizierenden Datensätze
+## Rechtliche Prüfung / Auswahl der zu publizierenden Datensätze
 
 </summary>
 
-Anhand des zuvor erstellten Dateninventars prüfen wir nun gemeinsam, welche Daten wir veröffentlichen wollen und dürfen. [Checkliste](https://github.com/statistikZG/opendatazug/wiki/Abkl%C3%A4rungen-Publikationsprozess)
+Anhand des zuvor erstellten Dateninventars prüfen wir nun gemeinsam, welche Daten wir veröffentlichen _wollen _und _dürfen_. [Checkliste](https://github.com/statistikZG/opendatazug/wiki/Abkl%C3%A4rungen-Publikationsprozess)
 
 Es resultiert auf diesem Wege eine Kandidatenliste mit potenziellen OGD-Datensätzen.
 </details>

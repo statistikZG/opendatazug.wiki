@@ -55,14 +55,7 @@ Für die im Dateninventar identifizierten OGD-Kandidaten schauen wir uns nun an,
 
 So erhalten wir eine Liste mit Daten, die wir sowohl veröffentliche _dürfen_, wie auch veröffentlich _können_.
 
-<table>
-<tr>
-<th>
 
-:warning: **Sollten die vorliegenden Daten bereits in einer Form öffentlich sein, beispielsweise in einem Jahresbericht, in Webgrafiken, oder ähnlichem, dürften all diese Prüfungen bereits stattgefunden haben und müssen nicht vertieft abgehandelt werden!**
-</th>
-</tr>
-</table>
 </details>
 
 <details>

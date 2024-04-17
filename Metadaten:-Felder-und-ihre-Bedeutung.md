@@ -285,3 +285,4 @@ https://dcat-ap.ch/releases/2.0/dcat-ap-ch.html#distribution-modification-date
 </tr>
 </table>
 
+[:arrow_backward: zurück zum Hauptprozess](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)

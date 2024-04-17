@@ -35,5 +35,5 @@ Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus
 
 </details>
 
-
+***
 [:arrow_backward: zurück zum Hauptprozess](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)

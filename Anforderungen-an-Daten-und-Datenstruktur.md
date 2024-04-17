@@ -247,4 +247,5 @@ Gehören mehrere, inhaltlich unterschiedliche Dateien zu einem Metadatensatz, so
 * Geomorphologie_Prozesse.gpkg
 
 
+***
 [:arrow_backward: zurück zum Hauptprozess](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)

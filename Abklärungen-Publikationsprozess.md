@@ -14,7 +14,9 @@ Für die Publikation einer Datei als Open Government Data, sind einige Vorabklä
 Bei Fragen und Unklarheiten steht die Fachstelle Statistik gerne zur Verfügung.
 
 ## Prüfschritte
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/72ed9078-36b9-4acb-9dc6-b16c1e9cd052)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/a03fa46a-020c-4029-a7ff-783912c216fe)
+
+*_**Besonders schützenswerte Personendaten** sind alle Angaben über die religiösen, weltanschaulichen, politischen und berufspolitischen Ansichten oder Tätigkeiten, die Intimsphäre, die Gesundheit, die ethnische Zugehörigkeit, Massnahmen der sozialen Hilfe sowie administrative und strafrechtliche Verfolgungen und Sanktionen. Ebenso fallen darunter biometrische Daten, die mittels technischer Verfahren die eindeutige Identifizierung einer natürlichen Person erlauben, sowie genetische Daten._
 
 <details>
 <summary>
@@ -31,7 +33,7 @@ Vorweg ist sicherzustellen, dass Du als Organisationseinheit die Rechte am vorli
 ### 2. Enthält der Datensatz Personendaten oder sind Rückschlüsse möglich?
 
 </summary>
-Grundsätzlich werden nur Sachdaten als OGD publiziert. Es muss nun aber geprüft werden, ob aus dem publizierten Datensatz Rückschlüsse auf bestimmte Personen gezogen werden können, bzw. ob ein zu publizierender Datensatz ausnahmsweise doch Personendaten enthält und damit die Bestimmungen des Datenschutzrechts einzuhalten sind. Gemäss Art. 3 lit.a DSG gelten als Personendaten, «alle Angaben, die sich auf eine bestimmte oder bestimmbare Person beziehen». Drei Voraussetzungen müssen erfüllt sein, damit ein Personendatum gegeben ist:
+Grundsätzlich werden nur Sachdaten als OGD publiziert. Es muss nun aber geprüft werden, ob aus dem publizierten Datensatz Rückschlüsse auf bestimmte Personen gezogen werden können, bzw. ob ein zu publizierender Datensatz ausnahmsweise doch Personendaten enthält und damit die Bestimmungen des Datenschutzrechts einzuhalten sind. Gemäss § 2 lit. a DSG gelten als Personendaten, «alle Angaben, die sich auf eine bestimmte oder bestimmbare Person beziehen». Drei Voraussetzungen müssen erfüllt sein, damit ein Personendatum gegeben ist:
 
 - Angaben: Liegen Informationen vor, die auf den Empfang, die Aufbewahrung oder die Vermittlung von Daten abzielen?
 - Personenbezug: Lassen sich Informationen einer oder mehreren Personen zuordnen?
@@ -45,7 +47,7 @@ Grundsätzlich werden nur Sachdaten als OGD publiziert. Es muss nun aber geprüf
 ### 3. Handelt es sich dabei um besonders schützenswerte Personendaten?
 
 </summary>
-Es ist nun zu prüfen, ob es sich bei den vorliegenden Personendaten um besonders schützenswerte Personendaten gemäss Art. 3 lit. c DSG handelt. Besonders schützenswerte Personendaten sind Daten, denen ein besonderes Potential zur Verletzung der Persönlichkeit der betroffenen Person innewohnt, was einen verstärkten Schutz erfordert. Konkret erfasst die gesetzliche Definition Daten über:
+Es ist nun zu prüfen, ob es sich bei den vorliegenden Personendaten um besonders schützenswerte Personendaten gemäss § 2 lit. b DSG handelt. Besonders schützenswerte Personendaten sind Daten, denen ein besonderes Potential zur Verletzung der Persönlichkeit der betroffenen Person innewohnt, was einen verstärkten Schutz erfordert. Konkret erfasst die gesetzliche Definition Daten über:
 
 1. die religiösen, weltanschaulichen, politischen oder gewerkschaftlichen Ansichten oder Tätigkeiten,
 2. die Gesundheit, die Intimsphäre oder die Rassenzugehörigkeit,
@@ -58,10 +60,10 @@ Falls es sich um besonders schützenswerten Personendaten handelt, muss geprüft
 <details>
 <summary>
 
-### 4. Erlaubt ein Rechtsatz (unabhängig von der Normstufe) die Publikation der Personendaten?
+### 4. Erlaubt eine Verordnung / ein Gesetz die Publikation der Personendaten?
 
 </summary>
- Eine Publikation von Personendaten ist gemäss Art. 17 Abs. 1 und Art. 19 Abs. 1 DSG nur dann möglich, wenn dafür eine gesetzliche Grundlage besteht. Es ist somit zu untersuchen, ob die Rechtsgrundlage der OGD-Publikation auch die Publikation der betreffenden Personendaten erlaubt. Nach Art. 19 Abs. 1bis DSG können Behörden zudem im Rahmen der aktiven behördlichen Information Personendaten veröffentlichen, wenn die Daten im Zusammenhang mit der Erfüllung öffentlicher Aufgaben stehen und an deren Bekanntgabe ein überwiegendes öffentliches Interesse besteht. Genügt die gesetzliche Grundlage, so ist zu fragen, ob sie die Publikation der betreffenden Personendaten zwingend vorsieht oder ob sie dem Verordnungsgeber oder der Verwaltung ein Ermessen einräumt, zu publizieren oder nicht. Besteht ein Ermessensspielraum, so ist bei jedem Datensatz einzeln zu prüfen, ob die Publikation der Daten verhältnismässig ist, um das damit angestrebte Ziel zu erreichen (Art. 4 Abs. 2 DSG).Genügt die gesetzliche Grundlage nicht, so können die Daten nur als OGD publiziert werden, wenn sie zuverlässig anonymisiert werden.
+ Eine Publikation von Personendaten ist gemäss § 5 Abs. 1 DSG nur dann möglich, wenn dafür eine gesetzliche Grundlage besteht. Es ist somit zu untersuchen, ob die Rechtsgrundlage der OGD-Publikation auch die Publikation der betreffenden Personendaten erlaubt. Nach § 5b Abs. 1 DSG können Behörden zudem im Rahmen der aktiven behördlichen Information Personendaten veröffentlichen, wenn die Daten im Zusammenhang mit der Erfüllung öffentlicher Aufgaben stehen und an deren Bekanntgabe ein überwiegendes öffentliches Interesse besteht. Genügt die gesetzliche Grundlage, so ist zu fragen, ob sie die Publikation der betreffenden Personendaten zwingend vorsieht oder ob sie dem Verordnungsgeber oder der Verwaltung ein Ermessen einräumt, zu publizieren oder nicht. Besteht ein Ermessensspielraum, so ist bei jedem Datensatz einzeln zu prüfen, ob die Publikation der Daten verhältnismässig ist, um das damit angestrebte Ziel zu erreichen. Genügt die gesetzliche Grundlage nicht, so können die Daten nur als OGD publiziert werden, wenn sie zuverlässig anonymisiert werden.
 </details>
 
 <details>
@@ -70,7 +72,7 @@ Falls es sich um besonders schützenswerten Personendaten handelt, muss geprüft
 ### 5. Erlaubt ein Gesetz die Publikation der besonders schützenswerten Personendaten?
 
 </summary>
- Liegen besonders schützenswerte Personendaten vor, muss die Publikation der Daten gemäss Art. 17 Abs. 2 DSG in einem Gesetz im formellen Sinn vorgesehen sein. Liegt für die Publikation der Personendaten ein Gesetz im formellen Sinn vor, so ist zu fragen, ob es die Publikation der betreffenden Personendaten zwingend vorsieht oder ob es der Verwaltung ein Ermessen einräumt, zu publizieren oder nicht. Besteht ein Ermessensspielraum, so ist bei jedem Datensatz einzeln zu prüfen, ob die Publikation der Daten verhältnismässig ist, um das damit angestrebte Ziel zu erreichen (Art. 4 Abs. 2 DSG).Genügt die gesetzliche Grundlage nicht, so können die Daten nur als OGD publiziert werden, wenn sie zuverlässig anonymisiert werden.
+ Liegen besonders schützenswerte Personendaten vor, muss die Publikation der Daten gemäss § 5 Abs. 2 DSG in einem Gesetz im formellen Sinn vorgesehen sein. Liegt für die Publikation der Personendaten ein Gesetz im formellen Sinn vor, so ist zu fragen, ob es die Publikation der betreffenden Personendaten zwingend vorsieht oder ob es der Verwaltung ein Ermessen einräumt, zu publizieren oder nicht. Besteht ein Ermessensspielraum, so ist bei jedem Datensatz einzeln zu prüfen, ob die Publikation der Daten verhältnismässig ist, um das damit angestrebte Ziel zu erreichen. Genügt die gesetzliche Grundlage nicht, so können die Daten nur als OGD publiziert werden, wenn sie zuverlässig anonymisiert werden.
 </details>
 
 <details>

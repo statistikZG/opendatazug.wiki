@@ -248,4 +248,4 @@ Gehören mehrere, inhaltlich unterschiedliche Dateien zu einem Metadatensatz, so
 
 
 ***
-[:arrow_backward: zurück zum Hauptprozess](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)
+[:arrow_backward: zurück zu Erfassen von Metadaten und Daten](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten)

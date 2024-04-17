@@ -165,4 +165,5 @@ Unter "Statistik" können Zugriffe auf den jeweiligen Datenkatalog und einzelne 
 
 </details>
 
+***
 [:arrow_backward: zurück zum Hauptprozess](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)

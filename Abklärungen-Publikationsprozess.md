@@ -112,4 +112,7 @@ Falls es sich um besonders schützenswerten Personendaten handelt, muss geprüft
  Falls eine gesetzliche Grundlage eine Quellenangabe für die weitere Nutzung des entsprechenden Datensatzes eine vorschreibt, müssen die Behörden diese verlangen. Bei allen anderen Datensätzen können die Behörden die Quellenangabe nicht verlangen. Auf dem Portal wird den Nutzern aber standardmässig bei jedem Datensatz empfohlen, die Quelle anzugeben.
 </details>
 
+
+***
+
 [:arrow_backward: zurück zum Hauptprozess](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)

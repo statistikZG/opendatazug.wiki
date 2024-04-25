@@ -14,7 +14,7 @@ Diese Dokumentation soll Dich dabei anleiten, Metadaten und Distributionen im Zu
 </summary>
 
 Gehe auf data.zg.ch und melde Dich mit den Dir zur Verfügung gestellten Login-Credentials ein.
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/36642e2b-4300-46a4-a413-75f718f237a3)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/81c45f9a-d496-4704-9ffc-be468bff580b)
 
 Du gelangst auf die Startseite mit der Auswahl
 

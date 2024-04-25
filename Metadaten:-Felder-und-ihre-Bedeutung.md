@@ -66,7 +66,7 @@ Identifikator\*
 </td>
 <td>
 
-_2d3b3912-8d91-4514-8e6c-d25b3f42daf5@kanton-zug_
+2d3b3912-8d91-4514-8e6c-d25b3f42daf5@kanton-zug
 </td>
 <td>wird automatisch befüllt</td>
 <td>

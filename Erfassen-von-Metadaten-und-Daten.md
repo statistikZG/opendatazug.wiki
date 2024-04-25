@@ -68,6 +68,7 @@ Während die Datensatz-ID automatisch generiert wird, die Organisations-ID ist a
 * **Kanton Zug**: @kanton-zug
 * **Stadt Zug**: @stadt-zug
 
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/43f9d638-b32d-42c5-96a0-e958d7d6051d)
 
 
 [:arrow_forward: Erläuterungen Metadaten-Felder](https://github.com/statistikZG/opendatazug/wiki/Metadaten:-Felder-und-ihre-Bedeutung)

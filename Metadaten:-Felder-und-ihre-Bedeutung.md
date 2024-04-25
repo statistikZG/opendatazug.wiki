@@ -6,6 +6,9 @@ Jeweils verlinkt sind weitere Informationen zum verwendeten Standard "[DCAT-AP-C
 
 # Datensatz
 
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/68004524-43fc-4a7f-ba39-570886a75697)
+
+
 <table>
 <tr>
 <th>Metadatenfeld</th>
@@ -170,6 +173,9 @@ https://dcat-ap.ch/releases/2.0/dcat-ap-ch.html#dataset-update-modification-date
 </table>
 
 # Distribution
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/1086ad46-b2ef-41a8-81b7-f687c5f2c50e)
+
 
 <table>
 <tr>

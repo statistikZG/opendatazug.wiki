@@ -59,11 +59,22 @@ Wenn Du Dir über die nötigen Abklärungen im Klaren bist und sie mit gutem Gew
 
 Fülle nun die Eingabemaske "Empfohlen" Schritt für Schritt aus. Die mit einem \* gekennzeichneten Felder enthalten Pflichtangaben.
 
+### :warning: Identifikator
+Das Metadatenfeld "Identifikator" dient als stabile Referenz für einen Metadatensatz. Mit einem Identifikator kann ein Metadatensatz jederzeit eindeutig referenziert werden.
+
+Der Identifikator hat das Format **_[Source-Dataset-ID]@[Source-Organisation-ID]_**
+
+Während die Datensatz-ID automatisch generiert wird, die Organisations-ID ist abhängig davon, in welcher Organisation Du tätig bist und muss von Dir ausgewählt werden:
+* **Kanton Zug**: @kanton-zug
+* **Stadt Zug**: @stadt-zug
+
+
+
 [:arrow_forward: Erläuterungen Metadaten-Felder](https://github.com/statistikZG/opendatazug/wiki/Metadaten:-Felder-und-ihre-Bedeutung)
 
 </details>
 
-**"IDENTIFIKATOR" SPÄTER AUSFÜHREN, PROZESS MUSS NOCH GEKLÄRT WERDEN**
+
 
 <details open>
 <summary>

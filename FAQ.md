@@ -3,7 +3,7 @@ Grundsätzlich entscheiden die jeweiligen Ämter, welche Daten publiziert werden
 
 
 ### Warum veröffentlichen wir Zuger Daten als OGD?
-Die kantonalen und gemeindlichen Verwaltungseinheiten produziert und verarbeitet grosse Mengen an Daten, die für die Öffentlichkeit nur zu einem kleinen Teil zugänglich oder frei nutz-bar sind.
+Die kantonalen und gemeindlichen Verwaltungseinheiten produziert und verarbeitet grosse Mengen an Daten, die aktuell für die Öffentlichkeit nur zu einem kleinen Teil zugänglich oder frei nutzbar sind.
 Der Zuger Regierungsrat sowie der Stadtrat haben 2022 mit der Verabschiedung der OGD-Strategie beschlossen, geeignete Daten aus der Verwaltung zu veröffentlichen. 
 Die Verwaltung fördert mit der Veröffentlichung von Daten und begleitenden Massnahmen die Transparenz, Nachvollziehbarkeit und Effizienz ihrer Tätigkeit. Sie schafft eine Voraussetzung für eine informierte und digital kompetente Gesellschaft und trägt bei zur Attraktivität des Wirtschaftsstandorts Zug sowie zur datengestützten Innovation.
 

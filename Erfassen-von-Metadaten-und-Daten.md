@@ -48,15 +48,17 @@ Hier können Vorschläge für konkrete Datensätze erfasst werden, die zu einem 
 
 Klicke unter "Vorschläge" auf den gewünschten Datensatz. Nun öffnest Du mit Klick auf "Datensatz erstellen" eine neue Erfassungsmaske.
 
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/0f513d44-27b2-4cd8-a27b-9165a1934876)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/b237cb40-6c96-4039-8b13-075cbb1ebbc1)
 
 Wenn Du Dir über die nötigen Abklärungen im Klaren bist und sie mit gutem Gewissen beantworten kannst, also die Checkliste nicht benötigst, kannst Du die Erfassungsmaske auch direkt unter "Datensätze" öffnen.
 
 **Wir empfehlen den Weg über "Vorschläge" und die enthaltene Checkliste. Dies hilft sicherzustellen, dass sämtliche Aspekte abgeklärt wurden.**
 
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/e100807c-34b0-460b-94f3-fc763b1db2f0)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/026a5cf6-5268-42b9-9875-3208d81f8535)
 
 Fülle nun die Eingabemaske "Empfohlen" Schritt für Schritt aus. Die mit einem \* gekennzeichneten Felder enthalten Pflichtangaben.
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/a633a0cb-4ef4-447d-97d0-4698efd78eaf)
+
 
 ### :warning: Identifikator
 Das Metadatenfeld "Identifikator" dient als stabile Referenz für einen Metadatensatz. Mit einem Identifikator kann ein Metadatensatz jederzeit eindeutig referenziert werden.
@@ -68,7 +70,7 @@ Während die Datensatz-ID automatisch generiert wird, die Organisations-ID ist a
 * **Stadt Zug**: @stadt-zug
 
 
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/43f9d638-b32d-42c5-96a0-e958d7d6051d)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/7711b3b2-06d6-40de-8f59-cabbc9a7221f)
 
 
 [:arrow_forward: Erläuterungen Metadaten-Felder](https://github.com/statistikZG/opendatazug/wiki/Metadaten:-Felder-und-ihre-Bedeutung)
@@ -86,16 +88,16 @@ Während die Datensatz-ID automatisch generiert wird, die Organisations-ID ist a
 
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/375926ec-6070-40b1-b6cf-730ec45cf5ae)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/datasets/#distributions)
 
-Zum bereits erfassten Metadatensatz können unter "Distributionen" eine oder mehrere Dateien hinzugefügt werden. ![image](https://github.com/statistikZG/opendatazug/assets/58164485/3ff87e05-1b16-4ee9-8bd3-478cce214392)
+Zum bereits erfassten Metadatensatz können unter "Distributionen" eine oder mehrere Dateien hinzugefügt werden. ![image](https://github.com/statistikZG/opendatazug/assets/58164485/953bf50c-7e66-4d99-a45c-22bb3b229276)
 
 In der nun geöffneten Eingabemaske wählst Du wiederum die "Empfohlen"-Angabe. Nun kann unter "Datei" eine Datei hochgeladen oder unter "Webadresse" eine URL zu einer Datei angegeben werden. Anschliessend füllst Du die Eingabemaske Schritt für Schritt aus und speicherst die Eingaben.
 Gib der Distribution einen passenden Namen. In den meisten Fällen kann derselbe Name verwendet werden, der bereits für den Metadatensatz verwendet wurde. (Für die Bezeichnung der eigentlichen Datei: siehe auch [:arrow_forward: Erläuterungen zur Dateibenennung](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur#dateibenennung)
 
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/88d19953-dc20-4215-9d00-c3e4ce97bbbd)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/d76cd646-99a6-4c72-92c1-174360844224)
 
 Die Datei wird nun als Distribution dem Datensatz hinzugefügt.
 
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/9ad69696-de88-4f58-b857-d7cf760e782b)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/7bef6ec2-9c7c-436b-8714-949d17c21958)
 
 </details>
 
@@ -114,24 +116,24 @@ Sowohl für Geodaten wie auch für Sachdaten können Visualisierungen im Sinne e
 
 Um eine Geodaten-Visualisierung zu erstellen, muss vorgängig ein Geodienst (WMS) erfasst werden.
 
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/870c2779-b4f2-4ed3-ae2a-2ebfd7ee1245)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/58106e18-2401-416c-8b71-db489efda4d6)
 
 Anschliessend kann über "Visualisierung" eine Vorschau erstellt werden. Als Titel verwenden wir "Kartenvorschau: \[Thema\]"
 
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/6668efb3-ed34-45a2-b195-b47a02b12a09)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/da8636be-07f8-4db5-8cd2-c50d6053794e)
 
 ### Fall SACHDATEN
 
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/6f87d9ba-2cc6-4da3-a5ae-87c8b3da044f)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/28b2f46e-2d5c-436c-ab96-1fe504d3e885)
 
 Im Falle von Sachdaten stehen mehrere Möglichkeiten der Vorschau zur Auswahl:
 
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/a01dbaff-6921-46e1-828f-b0db51d12621)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/796435b6-ecee-43c7-b8e3-4d2bef98163d)
 #### Diagramme (Balken / Linien)
 
 Für Diagramme wird angegeben, welche Spalten der Datentabelle (Distribution) als x-Achse und y-Achse agieren sollen. Als Titel verwenden wir "Diagramm: \[Thema\]"
 
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/a84267f8-a6ae-47ed-8794-068d45745c98)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/9c81b4a7-b609-4ece-a390-3802fda21dd5)
 
 #### Tabelle
 
@@ -173,7 +175,7 @@ Unter "Statistik" können Zugriffe auf den jeweiligen Datenkatalog und einzelne 
 * Dokumente
 * API-Aufrufe
 
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/cbad95f7-6356-4199-a255-93d32291c134)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/5543283b-757c-4fd3-965f-2abd8e511408)
 
 </details>
 

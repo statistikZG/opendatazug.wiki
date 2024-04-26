@@ -96,7 +96,7 @@ Konzept der "aufgeräumten Daten" für Datenstruktur von tabellarischen Daten. J
 * jede Zeile beschreibt genau ein Objekt
 * jede Zelle enthält genau einen Wert
 
-[:arrow_backward: mehr zu tidy data](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur#sachdaten)
+[▶️: mehr zu tidy data](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur#sachdaten)
 
 
 ### Verwaltungsdaten

@@ -2,13 +2,13 @@ Home
 
 OGD-Datenpublikation
 
-Abklärungen
+Abklärungen Publikationsprozess
 
-Anforderungen
+Anforderungen an Daten(struktur)
 
 Publikationsvarianten
 
-Metadaten & Daten
+Erfassen von Metadaten & Daten
 
 Metadaten-Felder
 

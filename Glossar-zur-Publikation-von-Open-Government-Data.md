@@ -1,6 +1,3 @@
-# Glossar zur Publikation von Open Government Data
-
-
 ### API (Application Programming Interface)
 Eine API ist eine Schnittstelle, die es unabhängigen IT-Anwendungen ermöglicht, miteinander zu kommunizieren und Daten auszutauschen. 
 

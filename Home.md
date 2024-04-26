@@ -8,6 +8,3 @@ Die Seite [OGD-Datenpublikation](https://github.com/statistikZG/opendatazug/wiki
 Wir freuen uns über Kontaktaufnahmen bei Fragen, Unklarheiten oder sonstigen Anliegen.
 
 
-Open Data Zug
-Fachstelle für Statistik
-opendata@zg.ch

@@ -2,15 +2,15 @@
 
 ### [OGD-Datenpublikation (Hauptseite)](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)
 
-[Abklärungen Publikationsprozess](https://github.com/statistikZG/opendatazug/wiki/Abkl%C3%A4rungen-Publikationsprozess)
+> [Abklärungen Publikationsprozess](https://github.com/statistikZG/opendatazug/wiki/Abkl%C3%A4rungen-Publikationsprozess)
 
-[Anforderungen an Daten(struktur)](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur)
+> [Anforderungen an Daten(struktur)](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur)
 
-[Publikationsvarianten](https://github.com/statistikZG/opendatazug/wiki/Publikationsvarianten)
+> [Publikationsvarianten](https://github.com/statistikZG/opendatazug/wiki/Publikationsvarianten)
 
-[Erfassen von Metadaten & Daten](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten)
+> [Erfassen von Metadaten & Daten](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten)
 
-[Metadaten-Felder](https://github.com/statistikZG/opendatazug/wiki/Metadaten:-Felder-und-ihre-Bedeutung)
+> [Metadaten-Felder](https://github.com/statistikZG/opendatazug/wiki/Metadaten:-Felder-und-ihre-Bedeutung)
 
 
 ***

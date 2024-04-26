@@ -12,8 +12,8 @@ Erfassen von Metadaten & Daten
 
 Metadaten-Felder
 
+
+
 FAQ
 
 Glossar
-
-Publikationsvarianten

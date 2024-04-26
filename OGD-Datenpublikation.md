@@ -119,7 +119,7 @@ Sind sowohl die Metadaten wie auch die zugehörigen Dateien erfasst, erhältst D
 <table>
 <tr>
 <th align="left">
-**:warning:** **Denk daran, Du als Datenowner bist verantwortlich für die publizierten Inhalte.**
+:warning:** **Denk daran, Du als Datenowner bist verantwortlich für die publizierten Inhalte.
 </th>
 </tr>
 </table>

@@ -116,10 +116,11 @@ Wie eine Visualisierung erstellt wird, erfährst Du unter [:arrow_forward: Visua
 Sind sowohl die Metadaten wie auch die zugehörigen Dateien erfasst, erhältst Du im OGD-Katalog über "Voransicht" einen kompletten Überblick zu jedem von Dir erfassten Metadatensatz und seinen Distributionen und Visualisierungen. Prüfe hier Deine Angaben, gerne auch im Vieraugenprinzip durch einen Arbeitskollegen / eine Arbeitskollegin.
 
 
+
 <table>
 <tr>
 <th align="left">
-:warning:** **Denk daran, Du als Datenowner bist verantwortlich für die publizierten Inhalte.
+:warning: Denk daran, Du als Datenowner bist verantwortlich für die publizierten Inhalte.
 </th>
 </tr>
 </table>

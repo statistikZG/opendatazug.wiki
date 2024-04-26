@@ -14,8 +14,6 @@ Metadaten-Felder
 
 
 ***
-
+Glossar
 
 FAQ
-
-Glossar

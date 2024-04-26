@@ -1,4 +1,4 @@
-[Willkommen](https://github.com/statistikZG/opendatazug/wiki)
+[Willkommen](https://github.com/statistikZG/opendatazug/wiki/Willkommen-bei-Open-Data-Zug)
 
 ### [OGD-Datenpublikation (Hauptseite)](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)
 

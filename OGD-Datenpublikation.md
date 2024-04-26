@@ -37,13 +37,14 @@ Anhand des zuvor erstellten Dateninventars prüfen wir nun gemeinsam, welche Dat
 Es resultiert auf diesem Wege eine Kandidatenliste mit potenziellen OGD-Datensätzen.
 <table>
 <tr>
-<th>
+<th align="left">
 
 :warning: **Sollten die vorliegenden Daten bereits in einer Form öffentlich sein, beispielsweise in einem Jahresbericht, in Webgrafiken, oder ähnlichem, dürften all diese Prüfungen bereits stattgefunden haben und müssen nicht vertieft abgehandelt werden!**
 </th>
 </tr>
 </table>
 </details>
+
 
 <details>
 <summary>

@@ -6,8 +6,7 @@ Jeweils verlinkt sind weitere Informationen zum verwendeten Standard "[DCAT-AP-C
 
 # Datensatz
 
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/68004524-43fc-4a7f-ba39-570886a75697)
-
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/79642004-35d8-4503-b6ab-8d63b0adcd79)
 
 <table>
 <tr>
@@ -69,7 +68,7 @@ Identifikator\*
 </td>
 <td>
 
-2d3b3912-8d91-4514-8e6c-d25b3f42daf5@kanton-zug
+90934ad5-d2be-4ebe-a256-fa9f75331cf7@kanton-zug
 </td>
 <td>wird automatisch befüllt</td>
 <td>

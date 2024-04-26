@@ -116,7 +116,7 @@ Sowohl für Geodaten wie auch für Sachdaten können Visualisierungen im Sinne e
 
 Um eine Geodaten-Visualisierung zu erstellen, muss vorgängig ein Geodienst (WMS) erfasst werden.
 
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/58106e18-2401-416c-8b71-db489efda4d6)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/f41b073c-3002-4013-ac49-7dfa0bf63be3)
 
 Anschliessend kann über "Visualisierung" eine Vorschau erstellt werden. Als Titel verwenden wir "Kartenvorschau: \[Thema\]"
 

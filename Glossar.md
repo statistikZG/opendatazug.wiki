@@ -17,7 +17,7 @@ siehe [Ressource](https://github.com/statistikZG/opendatazug/wiki/Glossar#ressou
 Lizenzen sind Nutzungsbedingungen, denen ein Datensatz unterliegt. Sie geben an, unter welchen Bedingungen ein Datensatz verwendet werden darf und welche Pflichten daraus für den Anwender entstehen.
 
 ### Metadaten
-Metadaten sind Informationen über die Daten. Sie werden im Datenkatalog nach dem DCAT-AP CH Standard hinterlegt.
+Metadaten sind Informationen über die Daten. Sie werden im Datenkatalog nach dem DCAT-AP CH Standard erfasst. Durch Metadaten wird ein Datenkatalog erst durchsuchbar.
 
 ### Metadatensatz
 Ein Metadatensatz entspricht einem Eintrag in einem Datenkatalog. Er wird von einer Verwaltungseinheit bzw. Organisation bereitgestellt und umfasst eine oder mehrere Ressourcen

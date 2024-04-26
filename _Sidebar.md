@@ -6,14 +6,14 @@ Abklärungen
 
 Anforderungen
 
+Publikationsvarianten
+
 Metadaten & Daten
+
+Metadaten-Felder
 
 FAQ
 
 Glossar
-
-Metadaten-Felder
-
-OGD-Datenpublikation
 
 Publikationsvarianten

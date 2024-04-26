@@ -21,7 +21,7 @@ Du gelangst auf die Startseite mit der Auswahl
 - Kataloge
 - Suche
 - Dokumentation
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/e2b34f63-2a94-4562-8367-872fd77854bb)
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/cfdc37a6-f4ec-478b-a303-3edfadb61e00)
 
 Unter "Kataloge" findest Du sämtliche Kataloge, auf die Du berechtigt bist (in diesem Beispiel "Sandbox Katalog"). ![image](https://github.com/statistikZG/opendatazug/assets/58164485/d06b3abe-c1d7-47f7-8041-d9c9a30ba709)
 

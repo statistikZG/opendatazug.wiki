@@ -65,7 +65,7 @@ Das Metadatenfeld "Identifikator" dient als stabile Referenz für einen Metadate
 
 Der Identifikator hat das Format **_[Source-Dataset-ID]@[Source-Organisation-ID]_**
 
-Während die Datensatz-ID automatisch generiert wird, die Organisations-ID ist abhängig davon, in welcher Organisation Du tätig bist und muss von Dir ausgewählt werden:
+Während die Datensatz-ID automatisch generiert wird, ist die Organisations-ID davon abhängig, in welcher Organisation Du tätig bist und muss von Dir ausgewählt werden:
 * **Kanton Zug**: @kanton-zug
 * **Stadt Zug**: @stadt-zug
 

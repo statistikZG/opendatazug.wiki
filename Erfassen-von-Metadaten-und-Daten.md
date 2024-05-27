@@ -29,6 +29,7 @@ Auf folgende Rubriken werden in der Folge näher eingegangen:
 
 - Vorschläge
 - Datensätze
+- Dokumente
 - Statistik
 
 ## Vorschläge
@@ -162,6 +163,22 @@ Sobald Du mit den Metadatensatz samt seinen Distributionen zufrieden bist und de
 
 <details open>
 <summary>
+
+
+## Dokumente
+
+</summary>
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/4639894f-5791-4105-9c6c-04aaf96fd3f2)[Entryscape-Doku](https://docs.entryscape.com/en/catalog/documents/)
+
+In der Rubrik "Dokumente" können Dateien auf dem OGD-Katalog gespeichert werden, die nicht explizit die Anforderungen per Definition von "Daten" erfüllen. Hierzu zählen beispielsweise Lizenztexte, Spezifikationen, Anleitungstexte/Dokumentationen, sowie ergänzende Unterlagen zu einem bestimmten Thema.
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/45f0e552-cf35-4a0f-b549-2e683b8dc168)
+
+Als "Dokument" erfasste Dateien können bei jedem beliebigen Metadatensatz referenziert werden.
+
+![image](https://github.com/statistikZG/opendatazug/assets/58164485/5e7aa764-5af7-44a5-a19c-62864be71691)
+
 
 ## Statistik
 

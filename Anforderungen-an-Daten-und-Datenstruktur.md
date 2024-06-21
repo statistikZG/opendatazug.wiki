@@ -72,17 +72,7 @@ Um eine bestmögliche Kompatibilität mit verwendeten Programmen zu gewährleist
 ## Wiederverwendbarkeit
 
 </summary>
-Voraussetzung für eine hohe Wiederverwendbarkeit ist nebst der zuvor aufgeführten Punkte die Verfügbarkeit einer ausreichenden Menge an Daten. Dazu zählen nicht nur gut beschriebene Metadaten um möglichst viel Kontext zu geben, sondern auch konkrete Daten mit möglichst hoher Auflösung/Granularität. Beispielsweise ist eine csv-Datei mit zwei, drei Zeilen weit weniger interessant zur Analyse, als eine hochaufgelöste Datei mit 100000 Zeilen. Dies soll jedoch kein Plädoyer für ausufernde Datensätze sein. Die publizierende Stelle sollte sich stets auch überlegen, welche Attribute wichtig sind und welche bloss die Dateien unnötig aufblähen. Es hilft auch, Datensätze wo sinnvoll in mehrere Dateien aufzuteilen. Es bietet sich z.B. an, Daten, die sich über mehrere Jahre erstrecken, in einzelne Jahresstände zu unterteilen.
-
-**Schlechtes Beispiel**
-
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/173d7fc3-6cbb-4488-8390-d11870b15199)
-
-**Gutes Beispiel**
-
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/46acc13b-ed0d-4812-aae6-9d1bae9d8677)
-
-Durch diese Aufteilung bleibt jede Datei in sich beständig, auch wenn neue Jahresstände dazukommen. Dies erleichtert die Verarbeitung der zur Verfügung stehenden Daten.
+Voraussetzung für eine hohe Wiederverwendbarkeit ist nebst der zuvor aufgeführten Punkte die Verfügbarkeit einer ausreichenden Menge an Daten. Dazu zählen nicht nur gut beschriebene Metadaten um möglichst viel Kontext zu geben, sondern auch konkrete Daten mit möglichst hoher Auflösung/Granularität. Beispielsweise ist eine csv-Datei mit zwei, drei Zeilen weit weniger interessant zur Analyse, als eine hochaufgelöste Datei mit 100000 Zeilen. Dies soll jedoch kein Plädoyer für ausufernde Datensätze sein. Die publizierende Stelle sollte sich stets auch überlegen, welche Attribute wichtig sind und welche bloss die Dateien unnötig aufblähen.
 </details>
 
 ### Diese Qualitätsstandards fliessen in die folgenden Vorgaben mit ein.

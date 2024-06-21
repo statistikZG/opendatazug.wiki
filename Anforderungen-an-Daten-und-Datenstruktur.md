@@ -73,6 +73,8 @@ Um eine bestmögliche Kompatibilität mit verwendeten Programmen zu gewährleist
 
 </summary>
 Voraussetzung für eine hohe Wiederverwendbarkeit ist nebst der zuvor aufgeführten Punkte die Verfügbarkeit einer ausreichenden Menge an Daten. Dazu zählen nicht nur gut beschriebene Metadaten um möglichst viel Kontext zu geben, sondern auch konkrete Daten mit möglichst hoher Auflösung/Granularität. Beispielsweise ist eine csv-Datei mit zwei, drei Zeilen weit weniger interessant zur Analyse, als eine hochaufgelöste Datei mit 100000 Zeilen. Dies soll jedoch kein Plädoyer für ausufernde Datensätze sein. Die publizierende Stelle sollte sich stets auch überlegen, welche Attribute wichtig sind und welche bloss die Dateien unnötig aufblähen.
+
+Um überbordende Dateigrössen zu verhindern, kann es sich lohnen, bspw. für jedes Kalenderjahr eine eigene Datei anzubieten. Ist die Dateigrösse aber überschaubar, können Dateien auch problemlos jeses Jahr um den aktuellen Stand erweitert werden. Dies kann bei der Dateibezeichnung berücksichtigt werden, indem auf das "bis" verzichtet wird (z.B. "_Bevölkerung ab 2020_")
 </details>
 
 ### Diese Qualitätsstandards fliessen in die folgenden Vorgaben mit ein.

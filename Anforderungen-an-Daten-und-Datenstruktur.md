@@ -95,9 +95,11 @@ Keine Spalten-Hierarchien, also keine miteinander zusammengeführten Zellen (z.B
 Spaltenüberschriften (Variabeln):
 
 - beginnen nicht mit einer Zahl,
-- haben keine Leerzeichen, sondern sind entweder zusammengeschrieben (Gross- und Kleinbuchstaben sind möglich) oder besser mittels 'Underscore' verbunden (z.B. gesuche_total),
+- sind kleingeschrieben,
+- haben keine Leerzeichen, sondern sind entweder zusammengeschrieben oder besser mittels 'Underscore' verbunden (z.B. gesuche_total),
 - haben keine Umlaute, sondern sind ausgeschrieben als ae, oe, ue und
-- haben keine Sonderzeichen, sondern sind ausgeschrieben (z.B. prozent statt %).
+- haben keine Sonderzeichen, sondern sind ausgeschrieben (z.B. prozent statt %)
+- Masseinheiten zur Variable dazuschreiben (bsp. "betrag_chf" oder "anteil_prozent")
 
 
 ```
@@ -107,7 +109,7 @@ jahr,organisationseinheit,gesuche_haengig_jan,gesuche_total,zugang_uneingeschrae
 ...
 ```
 
-Wir verzichten auf überflüssige Variablen (z.B. mit demselben Wert über die gesamte Reihe). Die Anzahl Variablen ist nicht beschränkt.
+Wir verzichten auf überflüssige Variablen (z.B. mit demselben Wert "Total" über die gesamte Reihe). Die Anzahl Variablen ist nicht beschränkt.
 
 Dabei spielt es keine Rolle, wenn man in der Fensteransicht nicht mehr alle Variablen auf einmal sieht.
 

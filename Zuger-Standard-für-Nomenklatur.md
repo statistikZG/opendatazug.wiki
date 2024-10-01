@@ -5,9 +5,32 @@ Als erweiterung der FAIR-Grundsätze gelten für die Zuger OGD-Datensätze folge
 
 | Variable| Beispiel | Bemerkung | Wertebereich
 |-------------|------|------|------|
-| gpkg | CH1903+ / LV95 (EPSG:2056) |------|------|
-| geojson | WGS84 (EPSG:4326) |------|------|
-| WMS / WFS / WMTS | CH1903+ / LV95 (EPSG:2056) |------|------|
+| datum|2021-12-24|ISO 8601: YYYY-MM-DD||
+| uhrzeit|14:30:00|ISO 8601: hh:mm:ss|
+| zeit|2021-12-24T14:30:00|ISO 8601: YYYY-MM-DDThh:mm:ss||
+| jahr|1984|||
+| monat|Januar|||
+| gemeinde|Baar|||
+| ort|Inwil|||
+| plz|6300|||
+| land|Dänemark|||
+| gebiet|Schweiz|Falls verschiedene räumliche Einheiten in derselben Spalte (bspw. Vergleich Schweiz vs. Kt ZG)||
+| geschlecht|f|f (feminin, weiblich, Frau, Frauen) und m (maskulin, männlich, Mann, Männer)|m/f|
+| kennzahl|jährliches Wachstum|||
+| anzahl|156042|||
+| betrag_chf|1200000000|Masseinheit nachgestellt||
+| anteil_prozent|34|Masseinheit nachgestellt||
+| laenge_km|23|Masseinheit nachgestellt||
+| laenge_m|1350|Masseinheit nachgestellt||
+| url|https://...|||
+
+
+
+
+
+
+
+
 
 
 * die Liste ist nicht abschliessend, die Grundprinzipien sollten auch für neue Variablen-Namen befolgt werden.

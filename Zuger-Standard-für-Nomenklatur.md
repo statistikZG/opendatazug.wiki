@@ -1,7 +1,7 @@
 Wir möchten die Arbeit mit den Zuger Daten möglichst einfach halten.
 Hierfür definieren wir hier einen Standard für die Nomenklatur, also die Benennung von Variablen sowie Werten, innerhalb von als OGD publizierten Datensätzen.
 
-Als erweiterung der FAIR-Grundsätze gelten für die Zuger OGD-Datensätze folgende Vorgaben, die wenn möglich umzusetzen sind.
+Als Erweiterung der FAIR-Grundsätze gelten für die Zuger OGD-Datensätze folgende Vorgaben, die wenn möglich umzusetzen sind.
 
 | Variable| Beispiel | Bemerkung | Wertebereich
 |-------------|------|------|------|
@@ -10,12 +10,23 @@ Als erweiterung der FAIR-Grundsätze gelten für die Zuger OGD-Datensätze folge
 | zeit|2021-12-24T14:30:00|ISO 8601: YYYY-MM-DDThh:mm:ss||
 | jahr|1984|||
 | monat|Januar|||
-| gemeinde|Baar|||
+| gemeinde|Baar||Zug, Oberägeri, Unterägeri, Menzingen, Baar, Cham, Hünenberg, Steinhausen, Risch, Walchwil, Neuheim|
 | ort|Inwil|||
+| |||zug: |
+| |||zug: |
+| |||zug: |
+| |||zug: |
+| |||zug: |
+| |||zug: |
+| |||zug: |
+| |||zug: |
+| |||zug: |
+| |||zug: |
+| |||zug: |
 | plz|6300|||
 | land|Dänemark|||
 | gebiet|Schweiz|Falls verschiedene räumliche Einheiten in derselben Spalte (bspw. Vergleich Schweiz vs. Kt ZG)||
-| geschlecht|f|f (feminin, weiblich, Frau, Frauen) und m (maskulin, männlich, Mann, Männer)|m/f|
+| geschlecht|f|**f** (feminin, weiblich, Frau, Frauen) und **m** (maskulin, männlich, Mann, Männer)|m/f|
 | kennzahl|jährliches Wachstum|||
 | anzahl|156042|||
 | betrag_chf|1200000000|Masseinheit nachgestellt||

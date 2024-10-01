@@ -15,7 +15,7 @@ Als Erweiterung der FAIR-Grundsätze gelten für die Zuger OGD-Datensätze folge
 | |||Oberägeri: Oberägeri, Alosen, Böschi, Morgarten|
 | |||Unterägeri: Unterägeri|
 | |||Menzingen: Menzingen, Edlibach, Finstersee|
-| |||Baar: Baar, Allenwinden, Blickensdorf, Deinikon, inwil, Neuägeri, Sihlbrugg Dorf, Walterswil|
+| |||Baar: Baar, Allenwinden, Blickensdorf, Deinikon, Inwil, Neuägeri, Sihlbrugg Dorf, Walterswil|
 | |||Cham: Cham, Lindencham, Friesencham, Rumentikon, Hagendorn, Bibersee, Niederwil, Oberwil, Hatwil, Islikon, Wannhäusern, Enikon |
 | |||Hünenberg: Hünenberg, Hünenberg See |
 | |||Steinhausen: Steinhausen|

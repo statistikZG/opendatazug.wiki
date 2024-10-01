@@ -11,18 +11,18 @@ Als Erweiterung der FAIR-Grundsätze gelten für die Zuger OGD-Datensätze folge
 | jahr|1984|||
 | monat|Januar|||
 | gemeinde|Baar||Zug, Oberägeri, Unterägeri, Menzingen, Baar, Cham, Hünenberg, Steinhausen, Risch, Walchwil, Neuheim|
-| ort|Inwil|||
-| |||zug: |
-| |||zug: |
-| |||zug: |
-| |||zug: |
-| |||zug: |
-| |||zug: |
-| |||zug: |
-| |||zug: |
-| |||zug: |
-| |||zug: |
-| |||zug: |
+| ort|Inwil||zug:|
+| |||Zug: |
+| |||Oberägeri: |
+| |||Unterägeri: |
+| |||Menzingen: |
+| |||Baar: |
+| |||Cham: |
+| |||Hünenberg: |
+| |||Steinhausen: |
+| |||Risch: |
+| |||Walchwil: |
+| |||Neuheim: |
 | plz|6300|||
 | land|Dänemark|||
 | gebiet|Schweiz|Falls verschiedene räumliche Einheiten in derselben Spalte (bspw. Vergleich Schweiz vs. Kt ZG)||

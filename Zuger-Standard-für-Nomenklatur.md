@@ -9,7 +9,7 @@ Als Erweiterung der FAIR-Grundsätze gelten für die Zuger OGD-Datensätze folge
 | uhrzeit|14:30:00|ISO 8601: hh:mm:ss|
 | zeit|2021-12-24T14:30:00|ISO 8601: YYYY-MM-DDThh:mm:ss||
 | jahr|1984|||
-| monat|Januar|||
+| monat|Januar||Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember|
 | gemeinde|Baar||Zug, Oberägeri, Unterägeri, Menzingen, Baar, Cham, Hünenberg, Steinhausen, Risch, Walchwil, Neuheim|
 | ort|Inwil||Zug: Zug, Oberwil, Zugerberg |
 | |||Oberägeri: Oberägeri, Alosen, Böschi, Morgarten|

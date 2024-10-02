@@ -11,6 +11,7 @@ Als Erweiterung der FAIR-Grundsätze gelten für die Zuger OGD-Datensätze folge
 | jahr|1984|||
 | monat|Januar||Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember|
 | gemeinde|Baar||Zug, Oberägeri, Unterägeri, Menzingen, Baar, Cham, Hünenberg, Steinhausen, Risch, Walchwil, Neuheim|
+| bfscode|1701|Gemeindenummer gemäss BFS|1701 - 1999|
 | ort|Inwil||**Zug**: Zug, Oberwil, Zugerberg |
 | |||**Oberägeri**: Oberägeri, Alosen, Böschi, Morgarten|
 | |||**Unterägeri**: Unterägeri|

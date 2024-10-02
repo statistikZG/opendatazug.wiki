@@ -11,17 +11,17 @@ Als Erweiterung der FAIR-Grundsätze gelten für die Zuger OGD-Datensätze folge
 | jahr|1984|||
 | monat|Januar||Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember|
 | gemeinde|Baar||Zug, Oberägeri, Unterägeri, Menzingen, Baar, Cham, Hünenberg, Steinhausen, Risch, Walchwil, Neuheim|
-| ort|Inwil||Zug: Zug, Oberwil, Zugerberg |
-| |||Oberägeri: Oberägeri, Alosen, Böschi, Morgarten|
-| |||Unterägeri: Unterägeri|
-| |||Menzingen: Menzingen, Edlibach, Finstersee|
-| |||Baar: Baar, Allenwinden, Blickensdorf, Deinikon, Inwil, Neuägeri, Sihlbrugg Dorf, Walterswil|
-| |||Cham: Cham, Lindencham, Friesencham, Rumentikon, Hagendorn, Bibersee, Niederwil, Oberwil, Hatwil, Islikon, Wannhäusern, Enikon |
-| |||Hünenberg: Hünenberg, Hünenberg See |
-| |||Steinhausen: Steinhausen|
-| |||Risch: Rotkreuz, Buonas, Holzhäusern, Risch|
-| |||Walchwil: Walchwil|
-| |||Neuheim: Neuheim|
+| ort|Inwil||**Zug**: Zug, Oberwil, Zugerberg |
+| |||**Oberägeri**: Oberägeri, Alosen, Böschi, Morgarten|
+| |||**Unterägeri**: Unterägeri|
+| |||**Menzingen**: Menzingen, Edlibach, Finstersee|
+| |||**Baar**: Baar, Allenwinden, Blickensdorf, Deinikon, Inwil, Neuägeri, Sihlbrugg Dorf, Walterswil|
+| |||**Cham**: Cham, Lindencham, Friesencham, Rumentikon, Hagendorn, Bibersee, Niederwil, Oberwil, Hatwil, Islikon, Wannhäusern, Enikon |
+| |||**Hünenberg**: Hünenberg, Hünenberg See |
+| |||**Steinhausen**: Steinhausen|
+| |||**Risch**: Rotkreuz, Buonas, Holzhäusern, Risch|
+| |||**Walchwil**: Walchwil|
+| |||**Neuheim**: Neuheim|
 | plz|6300|||
 | land|Dänemark|||
 | gebiet|Schweiz|Falls verschiedene räumliche Einheiten in derselben Spalte (bspw. Vergleich Schweiz vs. Kt ZG)||

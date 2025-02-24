@@ -29,10 +29,10 @@ Als Erweiterung der FAIR-Grundsätze gelten für die Zuger OGD-Datensätze folge
 | geschlecht|f|**f** (feminin, weiblich, Frau, Frauen) und **m** (maskulin, männlich, Mann, Männer)|m/f|
 | kennzahl|jährliches Wachstum|||
 | anzahl|156042|||
-| betrag_chf|1200000000|Masseinheit dem Spaltentitel nachgestellt||
-| anteil_prozent|34.81|Masseinheit dem Spaltentitel nachgestellt|falls Dezimalen: gerundet auf thematisch sinnvolle Stellen|
-| laenge_km|23.4|Masseinheit dem Spaltentitel nachgestellt|falls Dezimalen: gerundet auf thematisch sinnvolle Stellen|
-| laenge_m|1350|Masseinheit dem Spaltentitel nachgestellt||
+| betrag_chf|1200000000|Masseinheit dem Spaltentitel nachgestellt ("_chf")||
+| anteil_prozent|34.81|Masseinheit dem Spaltentitel nachgestellt ("_prozent")|falls Dezimalen: gerundet auf thematisch sinnvolle Stellen|
+| laenge_km|23.4|Masseinheit dem Spaltentitel nachgestellt ("_km")|falls Dezimalen: gerundet auf thematisch sinnvolle Stellen|
+| laenge_m|1350|Masseinheit dem Spaltentitel nachgestellt ("_m")||
 | url|https://...|||
 
 

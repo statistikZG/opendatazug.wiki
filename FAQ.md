@@ -9,7 +9,7 @@ Die Verwaltung fördert mit der Veröffentlichung von Daten und begleitenden Mas
 
 
 ### Wo werden Zuger Open Government Data publiziert?
-Offene Daten des Kantons Zug sind auf dem Zuger OGD-Katalog sowie der nationale OGD-Plattform [opendata.swiss](http://opendata.swiss/) verfügbar.
+Offene Daten des Kantons Zug sind auf dem Zuger OGD-Katalog [opendata.zg.ch](http://opendata.zg.ch/) sowie der nationale OGD-Plattform [opendata.swiss](http://opendata.swiss/) verfügbar.
 
 
 ### Entstehen für die Datennutzer Kosten?
@@ -21,6 +21,7 @@ Es werden nur Daten veröffentlicht, die den Datenschutz nicht verletzen.
 
 
 ### Wo finde ich weitere Informationen über OGD?
+* [Open Government Data Portal Zug](https://zg.ch/opendata)
 * [Open Government Data Schweiz (BFS)](https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/ogd.html)
 * [Masterplan Open Government Data 2024-2027 (BFS)](https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/ogd/masterplan.html)
 * [OGD Strategie Schweiz 2019-2023](https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/ogd/strategie.html)

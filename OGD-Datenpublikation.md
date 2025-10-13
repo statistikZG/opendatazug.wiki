@@ -55,7 +55,8 @@ Es resultiert auf diesem Wege eine Kandidatenliste mit potenziellen OGD-Datensä
 
 </summary>
 
-Für die im Dateninventar identifizierten OGD-Kandidaten schauen wir uns nun an, ob und wie die Daten sich mit vertretbarem Aufwand in der erforderlichen Datenstruktur aufbereiten lassen. 
+Für die im Dateninventar identifizierten OGD-Kandidaten schauen wir uns nun an, ob und wie die Daten sich mit vertretbarem Aufwand in der erforderlichen Datenstruktur aufbereiten lassen.
+Dieser Punkt befasst sich auch mit der Frage, in welcher Form die Daten aktuell konkret vorliegen und wie sie in eine OGD-kompatible Form/Struktur überführt werden können.
 [:arrow_forward: Checkliste](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur)
 
 So erhalten wir eine Liste mit Daten, die wir sowohl veröffentliche _dürfen_, wie auch veröffentlich _können_.

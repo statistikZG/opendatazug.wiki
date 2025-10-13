@@ -23,6 +23,6 @@ Es werden nur Daten veröffentlicht, die den Datenschutz nicht verletzen. Sicher
 ### Wo finde ich weitere Informationen über OGD?
 * [Open Government Data Portal Zug](https://zg.ch/opendata)
 * [Open Government Data Schweiz (BFS)](https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/ogd.html)
-* [Masterplan Open Government Data 2024-2027 (BFS)](https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/ogd/masterplan.html)
+* [Masterplan Open Government Data 2024-2027 (BFS)](https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/ogd/strategie/masterplan.html)
 * [OGD Strategie Schweiz 2019-2023](https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/ogd/strategie.html)
 * [Nationales Open Government Data Portal](https://opendata.swiss/)

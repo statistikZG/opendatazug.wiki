@@ -13,7 +13,7 @@ Offene Daten des Kantons Zug sind auf dem Zuger OGD-Katalog [opendata.zg.ch](htt
 
 
 ### Entstehen für die Datennutzer Kosten?
-Die als OGD veröffentlichten Daten sind frei und kostenlos verfügbar.
+Nein! Die als OGD veröffentlichten Daten sind frei und kostenlos verfügbar.
  
 
 ### Kann durch OGD der Datenschutz verletzt werden?

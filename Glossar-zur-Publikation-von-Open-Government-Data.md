@@ -8,7 +8,7 @@ Mit dem csv-Dateiformat wird der Aufbau von Textdateien beschrieben. csv-Dateien
 Der Datenkatalog dient der Verwaltung und Dokumentation der Daten. Er soll die Nutzbarkeit und Sichtbarkeit der Daten fördern. Über den Datenkatalog können alle Informationen (Metadaten) für die Nutzung der Daten abgefragt werden. Im Datenkatalog werden die Metadaten jeweils pro Datensatz erfasst.
 
 ### Distribution
-siehe [Ressource](https://github.com/statistikZG/opendatazug/wiki/Glossar#ressource).
+siehe [Ressource](https://github.com/statistikZG/opendatazug/wiki/Glossar-zur-Publikation-von-Open-Government-Data#ressource).
 
 ### Lizenz
 Lizenzen sind Nutzungsbedingungen, denen ein Datensatz unterliegt. Sie geben an, unter welchen Bedingungen ein Datensatz verwendet werden darf und welche Pflichten daraus für den Anwender entstehen.

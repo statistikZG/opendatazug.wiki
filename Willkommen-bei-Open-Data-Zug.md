@@ -1,5 +1,4 @@
-
-![text1_small](https://github.com/statistikZG/opendatazug/assets/58164485/db5af3b2-72ce-413a-8452-1ddc563cafd6)
+![Startseite_github](https://github.com/user-attachments/assets/515a4eab-f66b-4367-ab67-de1a0cb32ff3)
 
 Willkommen auf der Wiki-Seite von Open Data Zug.
 Hier publiziert die kantonale Stelle für Open-Government-Data Wegleitungen und Hilfestellungen rund um die Publikation von Verwaltungsdaten als OGD.

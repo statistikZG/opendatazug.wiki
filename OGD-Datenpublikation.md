@@ -5,8 +5,7 @@ Diese Seite fasst die wichtigsten Informationen für Dich zusammen. Weiterführe
 Bei Fragen kannst Du Dich gerne jederzeit an opendata@zg.ch wenden.
 
 ### Ablaufschema
-
-![image](https://github.com/statistikZG/opendatazug/assets/58164485/3e45f4f4-9778-4727-a97d-98829dfd248f)
+<img width="1003" height="867" alt="Datenpublikation_Ablauf" src="https://github.com/user-attachments/assets/d729e13e-ded7-4767-bf27-2e71a0c93c2c" />
 
 
 

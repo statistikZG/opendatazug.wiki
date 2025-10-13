@@ -5,7 +5,8 @@ Diese Seite fasst die wichtigsten Informationen für Dich zusammen. Weiterführe
 Bei Fragen kannst Du Dich gerne jederzeit an opendata@zg.ch wenden.
 
 ### Ablaufschema
-<img width="1003" height="800" alt="Datenpublikation_Ablauf" src="https://github.com/user-attachments/assets/d729e13e-ded7-4767-bf27-2e71a0c93c2c" />
+
+<img width="1525" height="800" alt="Datenpublikation_Ablauf" src="https://github.com/user-attachments/assets/8d7714d6-178d-4157-b6f4-78ad13e5c60d" />
 
 
 

@@ -17,7 +17,7 @@ Die als OGD veröffentlichten Daten sind frei und kostenlos verfügbar.
  
 
 ### Kann durch OGD der Datenschutz verletzt werden?
-Es werden nur Daten veröffentlicht, die den Datenschutz nicht verletzen.
+Es werden nur Daten veröffentlicht, die den Datenschutz nicht verletzen. Sichergestellt wird dies durch die publizierende Stelle, gegebenenfalls in Rücksprache mit den Datenschutzbeauftragten bzw. des Rechtsdiensts.
 
 
 ### Wo finde ich weitere Informationen über OGD?

@@ -1,5 +1,8 @@
 Die steigende Nachfrage nach qualitativ hochwertigen Daten, insbesondere öffentlich zugänglichen Daten (Open Data), erhöht das Bewusstsein für Datenqualität. Schlechte Datenqualität erschwert die Wiederverwendung von Daten, da diese unklar, ungenau oder unvollständig sein können. Dadurch werden sie für Benutzer schwerer verständlich, schwieriger zu verarbeiten und, als Konsequenz daraus, weniger oder falsch verwendet, was letztlich die Glaubwürdigkeit des Datenanbieters beeinträchtigen kann. Um Daten leicht wiederverwendbar zu machen, ist es wichtig, dass Datenanbieter sicherstellen, dass diese leicht zu finden, zu analysieren und zu visualisieren sind. Die Datenqualität umfasst verschiedene Aspekte wie Konsistenz, Konformität und Vollständigkeit sowie die Dokumentation der Daten. Die **FAIR**-Grundsätze bieten einen Rahmen für die Verwaltung von Daten, der vier Dimensionen umfasst:
 
+<img width="600" height="240" alt="FAIR_prinzip" src="https://github.com/user-attachments/assets/731ce86c-9aa3-431a-9fad-ebd780ad395c" />
+
+
 - **F**indability (Auffindbarkeit)
 - **A**ccessibility (Zugänglichkeit)
 - **I**nteroperability (Interoperabilität)

@@ -19,7 +19,7 @@ Metadaten sind Informationen über die Daten. Sie werden im Datenkatalog nach de
 ### Metadatensatz
 Ein Metadatensatz entspricht einem Eintrag in einem Datenkatalog. Er wird von einer Verwaltungseinheit bzw. Organisation bereitgestellt und umfasst eine oder mehrere Ressourcen
 
-### Offene Verwaltungsdaten - (OGD - Open Government Data)
+### Offene Verwaltungsdaten (OGD - Open Government Data)
 Nicht schützenswerte, strukturierte und maschinenlesbare Verwaltungsdaten, die staatliche oder Organisationen mit einem staatlichen Auftrag der Öffentlichkeit unter offenen Nutzungsbedingungen (bzw. Lizenzen) zur freien Nutzung zur Verfügung stellen; siehe auch Definition und Bedingungen von offenen Verwaltungsdaten.
 
 ### OGD-Prinzipien

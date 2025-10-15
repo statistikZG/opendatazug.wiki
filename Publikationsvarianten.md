@@ -12,7 +12,7 @@ Daraus ergeben sich verschiedene Publikationsvarianten:
 <details>
 <summary>
 
-### 1. Direkter manueller Upload in den OGD-Katalog
+## 1. Direkter manueller Upload in den OGD-Katalog
 
 </summary>
 Die zuständige Person seitens Datenowner meldet sich im OGD-Katalog unter data.zg.ch an und lädt die Datei selbständig hoch. Er/Sie passt die Metadaten an und speichert sie gemäss Vorgaben.
@@ -21,7 +21,7 @@ Die zuständige Person seitens Datenowner meldet sich im OGD-Katalog unter data.
 <details>
 <summary>
 
-### 2. Automatisierter Upload durch den Datenowner
+## 2. Automatisierter Upload durch den Datenowner
 
 </summary>
 Die zuständige Person seitens Datenowner erstellt einen Auto-Upload im OGD-Katalog. Er/Sie passt die Metadaten an und speichert sie gemäss Vorgaben.
@@ -30,14 +30,14 @@ Die zuständige Person seitens Datenowner erstellt einen Auto-Upload im OGD-Kata
 <details>
 <summary>
 
-### 3. Automatisierter Upload (und ggf. Verarbeitung) durch Open Data Zug
+## 3. Automatisierter Upload (und ggf. Verarbeitung) durch Open Data Zug
 
 </summary>
 Falls beim Datenowner keine Automatisierungstools vorhanden sind, ein manueller Upload jedoch wegen einer hohen Aktualisierungshäufigkeit nicht in Frage kommt, hilft Open Data Zug:
 Der Datenowner liefert die Datei in einer festgelegten Form/Struktur, Open Data Zug übernimmt die OGD-konforme Aufbereitung der Datei sowie die Aktualisierung. Dieser Prozess wird wenn immer möglich automatisiert.
 </details>
 
-
+## Speicherort der Dateien
 Die schlussendlich als OGD-Datensätze auf dem OGD-Katalog publizierten Dateien können auf zwei unterschiedliche Arten bereitgestellt werden:
 
 1. **Dateiupload in den Katalog** auf den OGD-Katalog (Datei ist auf dem Datenkatalog gespeichert)
@@ -48,7 +48,7 @@ Das Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist [:arrow_
 <details>
 <summary>
 
-## Dateiupload in den Katalog
+### Dateiupload in den Katalog
 
 </summary>
 Ein Dateiupload kann sowohl manuell über die Eingabemaske "Distribution" im Datenkatalog erfolgen, als auch über die Schnittstelle (API) automatisiert werden. Gerade bei selten aktualisierten oder bloss einmalig hochgeladenen Dateien bietet sich der manuelle Upload durch seine Einfachheit an.
@@ -61,7 +61,7 @@ Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus
 <details>
 <summary>
 
-## Verlinkung
+### Verlinkung
 
 </summary>
 Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus dem Internet zugänglich machen kann, empfehlen wir die Variante "Verlinkung". Auf diese Weise entfällt die zusätzliche Komplexität der Schnittstelle und Du brauchst Dich bloss Deinerseits auf Deinem vertrauten System um die Aktualisierung zu kümmern.

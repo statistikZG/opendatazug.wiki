@@ -5,7 +5,7 @@
 * Stabilität der vorliegenden Datenstruktur
 * Vorhandensein von Automatisierungs-Tools
 
-<img width="1587" height="400" alt="grafik" src="https://github.com/user-attachments/assets/579a47ca-24ad-43c1-ace9-38d963c532b1" />
+<img width="1587" height="350" alt="grafik" src="https://github.com/user-attachments/assets/579a47ca-24ad-43c1-ace9-38d963c532b1" />
 
 Daraus ergeben sich verschiedene Publikationsvarianten:
 * Direkter manueller Upload in den OGD-Katalog

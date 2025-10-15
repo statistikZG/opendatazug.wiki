@@ -1,3 +1,21 @@
+Über die Art und Weise, wie die Datensätze vom Datenowner auf den OGD-Katalog gelangen, entscheiden folgende Faktoren:
+
+* Aktualisierungshäufigkeit
+* OGD-Konformität der vorliegenden Datenstruktur
+* Stabilität der vorliegenden Datenstruktur
+* Vorhandensein von Automatisierungs-Tools
+
+<img width="1587" height="603" alt="grafik" src="https://github.com/user-attachments/assets/579a47ca-24ad-43c1-ace9-38d963c532b1" />
+
+Daraus ergeben sich verschiedene Publikationsvarianten:
+* Direkter manueller Upload in den OGD-Katalog
+* Automatisierter Upload durch die Fachstelle für Daten und Statistik
+* Automatisierte Verarbeitung und anschliessender Upload durch die Fachstelle für Daten und Statistik
+
+
+
+
+
 Die schlussendlich als OGD-Datensätze auf dem OGD-Katalog publizierten Dateien können auf zwei unterschiedliche Arten bereitgestellt werden:
 
 1. **Dateiupload** auf den OGD-Katalog (Datei ist auf dem Datenkatalog gespeichert)

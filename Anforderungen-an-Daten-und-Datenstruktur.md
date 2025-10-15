@@ -3,6 +3,7 @@ Die steigende Nachfrage nach qualitativ hochwertigen Daten, insbesondere öffent
 <img width="600" height="240" alt="FAIR_prinzip" src="https://github.com/user-attachments/assets/731ce86c-9aa3-431a-9fad-ebd780ad395c" />
 
 
+
 - **F**indability (Auffindbarkeit)
 - **A**ccessibility (Zugänglichkeit)
 - **I**nteroperability (Interoperabilität)

@@ -54,7 +54,7 @@ Daraus ergeben sich verschiedene Publikationsvarianten:
 ## 1. Manueller Upload in den OGD-Katalog
 
 </summary>
-Die zuständige Person seitens Datenowner meldet sich im OGD-Katalog unter data.zg.ch an und lädt die Datei selbständig hoch. Er/Sie passt die Metadaten an und speichert sie gemäss Vorgaben.
+Du (oder eine andere Person Deiner Organisationseinheit) meldet sich im OGD-Katalog unter data.zg.ch an und lädt die Datei selbständig hoch. Du passt die Metadaten an und speicherst sie gemäss Vorgaben.
 
 **Voraussetzung**: Datei liegt in OGD-konformer Struktur und in maschinenlesbarem Format vor.
 
@@ -69,7 +69,7 @@ Die zuständige Person seitens Datenowner meldet sich im OGD-Katalog unter data.
 ## 2. Automatisierter Upload durch den Datenowner
 
 </summary>
-Die zuständige Person seitens Datenowner erstellt einen Auto-Upload im OGD-Katalog. Er/Sie passt die Metadaten an und speichert sie gemäss Vorgaben.
+Du (oder eine andere Person Deiner Organisationseinheit) erstellst einen Auto-Upload im OGD-Katalog. Du passt die Metadaten an und speicherst sie gemäss Vorgaben.
 
 **Voraussetzung**: Datei liegt in OGD-konformer Struktur und in maschinenlesbarem Format vor. Ein Tool zur Automatisierung ist vorhanden.
 
@@ -84,8 +84,8 @@ Die zuständige Person seitens Datenowner erstellt einen Auto-Upload im OGD-Kata
 ## 3. Datenlieferung an Open Data Zug, Verarbeitung & Upload
 
 </summary>
-Falls beim Datenowner keine Automatisierungstools vorhanden sind, ein manueller Upload jedoch wegen einer hohen Aktualisierungshäufigkeit nicht in Frage kommt, hilft Open Data Zug:
-Der Datenowner liefert die Datei in einer festgelegten Form/Struktur, Open Data Zug übernimmt die OGD-konforme Aufbereitung der Datei sowie die Aktualisierung. Dieser Prozess wird wenn immer möglich automatisiert.
+Falls in Deiner Organisationseinheit keine Automatisierungstools vorhanden sind, ein manueller Upload jedoch wegen einer hohen Aktualisierungshäufigkeit nicht in Frage kommt, hilft Open Data Zug:
+Du lieferst die Datei in einer festgelegten Form/Struktur, wir von Open Data Zug übernehmen die OGD-konforme Aufbereitung der Datei sowie die Aktualisierung. Dieser Prozess wird wenn immer möglich automatisiert.
 
 **Voraussetzung**: Mindestvoraussetzung hierfür ist eine stabile Datenstruktur. Darauf basierend kann seitens Open Data Zug ein Prozess erstellt werden, der eine OGD-konform strukturierte, maschinenlesbare Datei generiert.
 

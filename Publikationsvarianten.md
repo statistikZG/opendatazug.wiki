@@ -18,7 +18,6 @@ Ein Dateiupload kann sowohl manuell über die Eingabemaske "Distribution" im Dat
 Werden Dateien aber regelmässig (täglich bis monatlich) aktualisiert, ist das Einrichten einer Automatisierung sinnvoll.
 
 </details>
-
 <details>
 <summary>
 

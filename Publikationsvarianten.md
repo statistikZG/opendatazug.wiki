@@ -16,6 +16,7 @@ Daraus ergeben sich verschiedene Publikationsvarianten:
 
 </summary>
 Die zuständige Person seitens Datenowner meldet sich im OGD-Katalog unter data.zg.ch an und lädt die Datei selbständig hoch. Er/Sie passt die Metadaten an und speichert sie gemäss Vorgaben.
+
 **Voraussetzung**: Datei liegt in OGD-konformer Struktur und in maschinenlesbarem Format vor.
 </details>
 
@@ -26,6 +27,7 @@ Die zuständige Person seitens Datenowner meldet sich im OGD-Katalog unter data.
 
 </summary>
 Die zuständige Person seitens Datenowner erstellt einen Auto-Upload im OGD-Katalog. Er/Sie passt die Metadaten an und speichert sie gemäss Vorgaben.
+
 **Voraussetzung**: Datei liegt in OGD-konformer Struktur und in maschinenlesbarem Format vor. Ein Tool zur Automatisierung ist vorhanden.
 </details>
 
@@ -37,6 +39,7 @@ Die zuständige Person seitens Datenowner erstellt einen Auto-Upload im OGD-Kata
 </summary>
 Falls beim Datenowner keine Automatisierungstools vorhanden sind, ein manueller Upload jedoch wegen einer hohen Aktualisierungshäufigkeit nicht in Frage kommt, hilft Open Data Zug:
 Der Datenowner liefert die Datei in einer festgelegten Form/Struktur, Open Data Zug übernimmt die OGD-konforme Aufbereitung der Datei sowie die Aktualisierung. Dieser Prozess wird wenn immer möglich automatisiert.
+
 **Voraussetzung**: Mindestvoraussetzung hierfür ist eine stabile Datenstruktur. Darauf basierend kann seitens Open Data Zug ein Prozess erstellt werden, der eine OGD-konform strukturierte, maschinenlesbare Datei generiert.
 </details>
 

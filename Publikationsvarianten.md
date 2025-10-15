@@ -12,7 +12,7 @@ Daraus ergeben sich verschiedene Publikationsvarianten:
 <details>
 <summary>
 
-## 1. Direkter manueller Upload in den OGD-Katalog
+## 1. Manueller Upload in den OGD-Katalog
 
 </summary>
 Die zuständige Person seitens Datenowner meldet sich im OGD-Katalog unter data.zg.ch an und lädt die Datei selbständig hoch. Er/Sie passt die Metadaten an und speichert sie gemäss Vorgaben.
@@ -30,7 +30,7 @@ Die zuständige Person seitens Datenowner erstellt einen Auto-Upload im OGD-Kata
 <details>
 <summary>
 
-## 3. Automatisierter Upload (und ggf. Verarbeitung) durch Open Data Zug
+## 3. Datenlieferung an Open Data Zug, Verarbeitung & Upload
 
 </summary>
 Falls beim Datenowner keine Automatisierungstools vorhanden sind, ein manueller Upload jedoch wegen einer hohen Aktualisierungshäufigkeit nicht in Frage kommt, hilft Open Data Zug:

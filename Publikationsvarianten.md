@@ -8,9 +8,10 @@
 <img width="1587" height="350" alt="grafik" src="https://github.com/user-attachments/assets/579a47ca-24ad-43c1-ace9-38d963c532b1" />
 
 Daraus ergeben sich verschiedene Publikationsvarianten:
-* Direkter manueller Upload in den OGD-Katalog
-* Automatisierter Upload durch die Fachstelle für Daten und Statistik
-* Automatisierte Verarbeitung und anschliessender Upload durch die Fachstelle für Daten und Statistik
+1. Direkter manueller Upload in den OGD-Katalog
+2. Automatisierter Upload durch den Datenowner
+3. Automatisierter Upload (und ggf. Verarbeitung) durch Open Data Zug
+
 
 
 

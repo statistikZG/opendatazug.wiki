@@ -15,7 +15,7 @@ Daraus ergeben sich verschiedene Publikationsvarianten:
 ### 1. Direkter manueller Upload in den OGD-Katalog
 
 </summary>
-Vorweg ist sicherzustellen, dass Du als Organisationseinheit die Rechte am vorliegenden Datensatz besitzt. Ist dies nicht der Fall, fällt die Entscheidung über eine allfällige Publikation nicht in Deine Zuständigkeit.
+Die zuständige Person seitens Datenowner meldet sich im OGD-Katalog unter data.zg.ch an und lädt die Datei selbständig hoch. Er/Sie passt die Metadaten an und speichert sie gemäss Vorgaben.
 </details>
 
 <details>
@@ -24,7 +24,7 @@ Vorweg ist sicherzustellen, dass Du als Organisationseinheit die Rechte am vorli
 ### 2. Automatisierter Upload durch den Datenowner
 
 </summary>
-Vorweg ist sicherzustellen, dass Du als Organisationseinheit die Rechte am vorliegenden Datensatz besitzt. Ist dies nicht der Fall, fällt die Entscheidung über eine allfällige Publikation nicht in Deine Zuständigkeit.
+Die zuständige Person seitens Datenowner erstellt einen Auto-Upload im OGD-Katalog. Er/Sie passt die Metadaten an und speichert sie gemäss Vorgaben.
 </details>
 
 <details>
@@ -33,7 +33,8 @@ Vorweg ist sicherzustellen, dass Du als Organisationseinheit die Rechte am vorli
 ### 3. Automatisierter Upload (und ggf. Verarbeitung) durch Open Data Zug
 
 </summary>
-Vorweg ist sicherzustellen, dass Du als Organisationseinheit die Rechte am vorliegenden Datensatz besitzt. Ist dies nicht der Fall, fällt die Entscheidung über eine allfällige Publikation nicht in Deine Zuständigkeit.
+Falls beim Datenowner keine Automatisierungstools vorhanden sind, ein manueller Upload jedoch wegen einer hohen Aktualisierungshäufigkeit nicht in Frage kommt, hilft Open Data Zug:
+Der Datenowner liefert die Datei in einer festgelegten Form/Struktur, Open Data Zug übernimmt die OGD-konforme Aufbereitung der Datei sowie die Aktualisierung. Dieser Prozess wird wenn immer möglich automatisiert.
 </details>
 
 

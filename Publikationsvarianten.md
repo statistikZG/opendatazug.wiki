@@ -45,7 +45,7 @@ Die schlussendlich als OGD-Datensätze auf dem OGD-Katalog publizierten Dateien 
 
 Das Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist [:arrow_forward: hier](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#distributionen-erfassen) ausführlich Schritt-für-Schritt beschrieben.
 
-<details open>
+<details>
 <summary>
 
 ## Dateiupload in den Katalog
@@ -58,7 +58,7 @@ Werden Dateien aber regelmässig (täglich bis monatlich) aktualisiert, ist das 
 Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus dem Internet zugänglich machen kann,
 </details>
 
-<details open>
+<details>
 <summary>
 
 ## Verlinkung

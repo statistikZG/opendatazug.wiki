@@ -7,7 +7,7 @@ Für die Publikation einer Datei als Open Government Data, sind einige Vorabklä
 Bei Fragen und Unklarheiten steht die Fachstelle Statistik gerne zur Verfügung.
 
 ## Prüfschritte
-<img width="1503" height="560" alt="grafik" src="https://github.com/user-attachments/assets/d603dd4f-ec55-4e28-bf73-8f421115cf5d" />
+<img width="1505" height="560" alt="grafik" src="https://github.com/user-attachments/assets/8692a092-7fd7-4b6f-afd3-2e5aefa68f83" />
 
 
 <details>

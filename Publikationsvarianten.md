@@ -40,7 +40,7 @@ Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus
 Über die Art und Weise, wie die Datensätze vom Datenowner auf den OGD-Katalog gelangen, entscheiden folgende Faktoren:
 
 * Aktualisierungshäufigkeit
-* OGD-Konformität der vorliegenden Datenstruktur
+* [OGD-Konformität](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur) der vorliegenden Datenstruktur
 * Stabilität der vorliegenden Datenstruktur
 * Vorhandensein von Automatisierungs-Tools
 

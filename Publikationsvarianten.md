@@ -40,7 +40,7 @@ Der Datenowner liefert die Datei in einer festgelegten Form/Struktur, Open Data 
 
 Die schlussendlich als OGD-Datensätze auf dem OGD-Katalog publizierten Dateien können auf zwei unterschiedliche Arten bereitgestellt werden:
 
-1. **Dateiupload** auf den OGD-Katalog (Datei ist auf dem Datenkatalog gespeichert)
+1. **Dateiupload in den Katalog** auf den OGD-Katalog (Datei ist auf dem Datenkatalog gespeichert)
 2. **Verlinkung** mit Download-Link auf dem OGD-Katalog (Datei liegt auf anderem System)
 
 Das Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist [:arrow_forward: hier](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten#distributionen-erfassen) ausführlich Schritt-für-Schritt beschrieben.
@@ -48,7 +48,7 @@ Das Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist [:arrow_
 <details open>
 <summary>
 
-## Dateiupload
+## Dateiupload in den Katalog
 
 </summary>
 Ein Dateiupload kann sowohl manuell über die Eingabemaske "Distribution" im Datenkatalog erfolgen, als auch über die Schnittstelle (API) automatisiert werden. Gerade bei selten aktualisierten oder bloss einmalig hochgeladenen Dateien bietet sich der manuelle Upload durch seine Einfachheit an.

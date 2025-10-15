@@ -58,7 +58,7 @@ Du (oder eine andere Person Deiner Organisationseinheit) meldet sich im OGD-Kata
 
 **Voraussetzung**: Datei liegt in OGD-konformer Struktur und in maschinenlesbarem Format vor.
 
-<img width="468" height="166" alt="grafik" src="https://github.com/user-attachments/assets/3448b4d1-6bb9-4e2e-8a73-fddb4aa56172" />
+<img width="456" height="154" alt="grafik" src="https://github.com/user-attachments/assets/995fc1fe-f457-4d84-b800-edb7a802a06c" />
 
 
 </details>
@@ -73,7 +73,7 @@ Du (oder eine andere Person Deiner Organisationseinheit) erstellst einen Auto-Up
 
 **Voraussetzung**: Datei liegt in OGD-konformer Struktur und in maschinenlesbarem Format vor. Ein Tool zur Automatisierung ist vorhanden.
 
-<img width="461" height="148" alt="grafik" src="https://github.com/user-attachments/assets/1c3392bb-59b5-43b0-9cbb-aeee9b1a690c" />
+<img width="457" height="155" alt="grafik" src="https://github.com/user-attachments/assets/f2b5d5c6-85f5-4f9f-9c65-7d62625c1ba4" />
 
 
 </details>
@@ -89,7 +89,7 @@ Du lieferst die Datei in einer festgelegten Form/Struktur, wir von Open Data Zug
 
 **Voraussetzung**: Mindestvoraussetzung hierfür ist eine stabile Datenstruktur. Darauf basierend kann seitens Open Data Zug ein Prozess erstellt werden, der eine OGD-konform strukturierte, maschinenlesbare Datei generiert.
 
-<img width="847" height="162" alt="grafik" src="https://github.com/user-attachments/assets/7f8c01a4-b381-40ec-a38c-e23fc82e2156" />
+<img width="843" height="152" alt="grafik" src="https://github.com/user-attachments/assets/be745742-4681-4ebd-88d7-f39bd1c69151" />
 
 </details>
 

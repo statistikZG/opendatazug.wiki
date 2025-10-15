@@ -44,7 +44,7 @@ Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus
 * Stabilität der vorliegenden Datenstruktur
 * Vorhandensein von Automatisierungs-Tools
 
-<img width="1587" height="350" alt="grafik" src="https://github.com/user-attachments/assets/579a47ca-24ad-43c1-ace9-38d963c532b1" />
+<img width="1757" height="350" alt="grafik" src="https://github.com/user-attachments/assets/d9edf482-4e46-4d0a-b752-5845d8e774e8" />
 
 Daraus ergeben sich verschiedene Publikationsvarianten:
 

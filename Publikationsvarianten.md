@@ -8,13 +8,33 @@
 <img width="1587" height="350" alt="grafik" src="https://github.com/user-attachments/assets/579a47ca-24ad-43c1-ace9-38d963c532b1" />
 
 Daraus ergeben sich verschiedene Publikationsvarianten:
-1. Direkter manueller Upload in den OGD-Katalog
-2. Automatisierter Upload durch den Datenowner
-3. Automatisierter Upload (und ggf. Verarbeitung) durch Open Data Zug
 
+<details>
+<summary>
 
+### 1. Direkter manueller Upload in den OGD-Katalog
 
+</summary>
+Vorweg ist sicherzustellen, dass Du als Organisationseinheit die Rechte am vorliegenden Datensatz besitzt. Ist dies nicht der Fall, fällt die Entscheidung über eine allfällige Publikation nicht in Deine Zuständigkeit.
+</details>
 
+<details>
+<summary>
+
+### 2. Automatisierter Upload durch den Datenowner
+
+</summary>
+Vorweg ist sicherzustellen, dass Du als Organisationseinheit die Rechte am vorliegenden Datensatz besitzt. Ist dies nicht der Fall, fällt die Entscheidung über eine allfällige Publikation nicht in Deine Zuständigkeit.
+</details>
+
+<details>
+<summary>
+
+### 3. Automatisierter Upload (und ggf. Verarbeitung) durch Open Data Zug
+
+</summary>
+Vorweg ist sicherzustellen, dass Du als Organisationseinheit die Rechte am vorliegenden Datensatz besitzt. Ist dies nicht der Fall, fällt die Entscheidung über eine allfällige Publikation nicht in Deine Zuständigkeit.
+</details>
 
 
 Die schlussendlich als OGD-Datensätze auf dem OGD-Katalog publizierten Dateien können auf zwei unterschiedliche Arten bereitgestellt werden:

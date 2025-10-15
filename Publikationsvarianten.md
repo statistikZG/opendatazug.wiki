@@ -15,9 +15,8 @@ Das Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist [:arrow_
 </summary>
 Ein Dateiupload kann sowohl manuell über die Eingabemaske "Distribution" im Datenkatalog erfolgen, als auch über die Schnittstelle (API) automatisiert werden. Gerade bei selten aktualisierten oder bloss einmalig hochgeladenen Dateien bietet sich der manuelle Upload durch seine Einfachheit an.
 
-Werden Dateien aber regelmässig (täglich bis monatlich) aktualisiert, ist das Einrichten einer Automatisierung sinnvoll. (Hierbei sind wir gerne behilflich. Bitte wende Dich dazu an opendata@zg.ch)
+Werden Dateien aber regelmässig (täglich bis monatlich) aktualisiert, ist das Einrichten einer Automatisierung sinnvoll.
 
-Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus dem Internet zugänglich machen kann,
 </details>
 
 <details>

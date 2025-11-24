@@ -83,14 +83,14 @@ Um überbordende Dateigrössen zu verhindern, kann es sich lohnen, bspw. für je
 
 ### Diese Qualitätsstandards fliessen in die folgenden Vorgaben mit ein.
 
-## Sachdaten
+# Sachdaten
 
 Sachdaten sollten für OGD nach dem Prinzip "[tidy data](https://cran.r-project.org/web/packages/tidyr/vignettes/tidy-data.html#:\~:text=Tidy%20data%20is%20a%20standard,each%20column%20is%20a%20variable.)" aufbereitet werden. Tidy data stellt sicher, dass die publizierten Dateien maschinenlesbar sind und dass einfach auf sie zugegriffen und mit ihnen gearbeitet werden kann.
 
 <details>
 <summary>
 
-### Pro Variable eine Spalte
+## Pro Variable eine Spalte
 
 </summary>
 Keine Spalten-Hierarchien, also keine miteinander zusammengeführten Zellen (z.B. um Ober- und Unterkategorien zu repräsentieren), sondern Oberkategorien in einer ersten Spalte, Unterkategorien in einer zweiten Spalte.
@@ -122,7 +122,7 @@ Dabei spielt es keine Rolle, wenn man in der Fensteransicht nicht mehr alle Vari
 <details>
 <summary>
 
-### Pro Beobachtung eine Zeile
+## Pro Beobachtung eine Zeile
 
 </summary>
 
@@ -138,7 +138,7 @@ Dabei spielt es keine Rolle, wenn man in der Fensteransicht nicht mehr alle Vari
 <details>
 <summary>
 
-### Pro Wert eine Zelle
+## Pro Wert eine Zelle
 
 </summary>
 Alle Zellen einer Spalte haben dasselbe Daten-Format. Die häufigsten sind:
@@ -202,7 +202,7 @@ Alle Zellen einer Spalte haben dasselbe Daten-Format. Die häufigsten sind:
  Werte mit Daten-Format URL schreiben wir standardmässig aufrufbar aus im Format https://....
 </details>
 
-## Geodaten
+# Geodaten
 
 Geodaten werden wenn immer möglich in den folgenden Datenformaten publiziert
 
@@ -223,23 +223,23 @@ Für die Benennung der als OGD bereitgestellten Dateien empfehlen wir folgende A
 3. Umlaute werden ausgeschrieben
 4. Bei Zeitständen wird die Zeitangabe nachgestellt mitgegeben
 
-### Gute Beispiele
+## Gute Beispiele
 
 * Bevoelkerung_pro_Gemeinde_2023.csv
 * Besucherfrequenz_Hallenbaeder_2021.csv
 * Arbeitslosenquote_1993-2023.csv
 * Geomorphologie_Phaenomene.gpkg
 
-## Spezialfälle
+# Spezialfälle
 
 Gehören mehrere, inhaltlich unterschiedliche Dateien zu einem Metadatensatz, sollte anhand des Dateinamens der Unterschied hervorgehoben werden.
 
-#### Beispiel 1
+## Beispiel 1
 
 * Verkehrszaehlstellen_Messdaten.csv
 * Verkehrszaehlstellen_Standorte.gpkg
 
-#### Beispiel 2
+## Beispiel 2
 
 * Geomorphologie_Phaenomene.gpkg
 * Geomorphologie_Prozesse.gpkg

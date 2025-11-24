@@ -38,7 +38,7 @@ Hier können Vorschläge für konkrete Datensätze erfasst werden, die zu einem 
 
 </details>
 
-<details open>
+<details closed>
 <summary>
 
 ## Metadaten erfassen ("Datensätze")
@@ -80,7 +80,7 @@ Während die Datensatz-ID automatisch generiert wird, ist die Organisations-ID d
 
 
 
-<details open>
+<details closed>
 <summary>
 
 ## Distributionen erfassen
@@ -102,7 +102,7 @@ Die Datei wird nun als Distribution dem Datensatz hinzugefügt.
 
 </details>
 
-<details open>
+<details closed>
 <summary>
 
 ## Visualisierungen erstellen
@@ -144,7 +144,7 @@ Im Falle der Tabelle wird die Datentabelle direkt als tabellarische Datenvorscha
 
 </details>
 
-<details open>
+<details closed>
 <summary>
 
 ## Datensatz publizieren
@@ -161,7 +161,7 @@ Sobald Du mit den Metadatensatz samt seinen Distributionen zufrieden bist und de
 
 </details>
 
-<details open>
+<details closed>
 <summary>
 
 

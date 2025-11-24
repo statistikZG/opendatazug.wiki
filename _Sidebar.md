@@ -1,14 +1,14 @@
 ### [Home](https://github.com/statistikZG/opendatazug/wiki/home)
 
-> [Abklärungen Publikationsprozess](https://github.com/statistikZG/opendatazug/wiki/Abkl%C3%A4rungen-Publikationsprozess)
+> [1. Abklärungen Publikationsprozess](https://github.com/statistikZG/opendatazug/wiki/1.-Abkl%C3%A4rungen-Publikationsprozess)
 
-> [Anforderungen an Daten(struktur)](https://github.com/statistikZG/opendatazug/wiki/Anforderungen-an-Daten-und-Datenstruktur)
+> [2. Anforderungen an Daten und Datenstruktur](https://github.com/statistikZG/opendatazug/wiki/2.-Anforderungen-an-Daten-und-Datenstruktur)
 
-> [Publikationsvarianten](https://github.com/statistikZG/opendatazug/wiki/Publikationsvarianten)
+> [3. Publikationsvarianten](https://github.com/statistikZG/opendatazug/wiki/3.-Publikationsvarianten)
 
-> [Erfassen von Metadaten & Daten](https://github.com/statistikZG/opendatazug/wiki/Erfassen-von-Metadaten-und-Daten)
+> [4. Erfassen von Metadaten und Daten](https://github.com/statistikZG/opendatazug/wiki/4.-Erfassen-von-Metadaten-und-Daten)
 
-> [Metadaten-Felder](https://github.com/statistikZG/opendatazug/wiki/Metadaten:-Felder-und-ihre-Bedeutung)
+> [5. Metadaten: Felder und ihre Bedeutung](https://github.com/statistikZG/opendatazug/wiki/5.-Metadaten:-Felder-und-ihre-Bedeutung)
 
 
 ***

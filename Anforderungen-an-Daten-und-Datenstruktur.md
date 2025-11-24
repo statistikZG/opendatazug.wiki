@@ -14,7 +14,7 @@ Durch die Gewährleistung von Daten höchster Qualität sowie von Datenkonsisten
 <details>
 <summary>
 
-## Auffindbarkeit
+# Auffindbarkeit
 
 </summary>
 
@@ -35,7 +35,7 @@ Beim Erstellen von Metadaten sollte darauf geachtet werden, möglichst präzise 
 <details>
 <summary>
 
-## Zugänglichkeit
+# Zugänglichkeit
 
 </summary>
  Eine des Grundprinzipien von Open Data ist Zugänglichkeit, also die ständige Verfügbarkeit der Daten und einfacher Zugriff auf ebendiese. Um eine umfangreiche Nutzung zu ermöglichen, sollte auf sämtliche Restriktionen verzichtet werden. Dies gelingt, indem Daten ohne Login/Registrierung von einer frei zugänglichen Website ("OGD-Katalog") heruntergeladen werden können.Um eine hohe Zugänglichkeit zu gewährleisten, sollte es dem User ermöglicht werden, mit möglichst wenigen Schritten zum gesuchten Datendownload zu gelangen. Dies bedingt, dass Dateien direkt aus dem OGD-Katalog heruntergeladen werden können und nicht bspw. auf eine weitere Seite verwiesen wird, auf der die Downloads getätigt werden können (kurzer Weg von der Suche bis zum Download).Pro Metadatensatz können mehrere Dateien zum Download angeboten werden, jedoch sollten sich diese strukturell nicht unterscheiden. Andernfalls wird empfohlen, einen neuen, passenden Metadatensatz zu erstellen.
@@ -44,7 +44,7 @@ Beim Erstellen von Metadaten sollte darauf geachtet werden, möglichst präzise 
 <details>
 <summary>
 
-## Interoperabilität
+# Interoperabilität
 
 </summary>
 
@@ -73,7 +73,7 @@ Um eine bestmögliche Kompatibilität mit verwendeten Programmen zu gewährleist
 <details>
 <summary>
 
-## Wiederverwendbarkeit
+# Wiederverwendbarkeit
 
 </summary>
 Voraussetzung für eine hohe Wiederverwendbarkeit ist nebst der zuvor aufgeführten Punkte die Verfügbarkeit einer ausreichenden Menge an Daten. Dazu zählen nicht nur gut beschriebene Metadaten um möglichst viel Kontext zu geben, sondern auch konkrete Daten mit möglichst hoher Auflösung/Granularität. Beispielsweise ist eine csv-Datei mit zwei, drei Zeilen weit weniger interessant zur Analyse, als eine hochaufgelöste Datei mit 100000 Zeilen. Dies soll jedoch kein Plädoyer für ausufernde Datensätze sein. Die publizierende Stelle sollte sich stets auch überlegen, welche Attribute wichtig sind und welche bloss die Dateien unnötig aufblähen.

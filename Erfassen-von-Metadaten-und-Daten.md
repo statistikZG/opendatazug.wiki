@@ -6,7 +6,7 @@ Im OGD-Katalog werden Datensätze erfasst, beschrieben und publiziert. Der Katal
 Diese Dokumentation soll Dich dabei anleiten, Metadaten und Distributionen im Zuger OGD-Katalog zu erfassen und zu publizieren. Sie stützt sich auf die <a href="https://docs.entryscape.com/en/catalog/" target="_blank">offizielle Entryscape-Doku</a> der Firma Metasolutions. Die entsprechenden Kapitel sind jeweils verlinkt.
 
 
-<details open>
+<details closed>
 <summary>
 
 ## Im OGD-Katalog anmelden

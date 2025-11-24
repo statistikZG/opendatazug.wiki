@@ -70,7 +70,7 @@ Identifikator\*
 
 90934ad5-d2be-4ebe-a256-fa9f75331cf7@kanton-zug
 </td>
-<td>wird automatisch befüllt</td>
+<td>Auswahl von @kanton / @stadt. Rest wird automatisch generiert</td>
 <td>
 
 https://dcat-ap.ch/releases/2.0/dcat-ap-ch.html#dataset-identifier

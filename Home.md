@@ -7,7 +7,7 @@ Diese Seite fasst die wichtigsten Informationen für Dich zusammen. Weiterführe
 
 Bei Fragen kannst Du Dich gerne jederzeit an opendata@zg.ch wenden.
 
-### Ablaufschema
+# Ablaufschema
 
 <img width="1557" height="560" alt="Datenpublikation_Ablauf" src="https://github.com/user-attachments/assets/682cbf90-bad5-4f67-91a2-437ad5a05a18" />
 
@@ -16,7 +16,7 @@ Bei Fragen kannst Du Dich gerne jederzeit an opendata@zg.ch wenden.
 <details>
 <summary>
 
-## Erstellung eines Dateninventars
+# Erstellung eines Dateninventars
 
 </summary>
 Wenn noch keine konkreten Ideen oder Bedürfnisse zur Datenpublikation bestehen, ist das Erstellen eines Dateninventars Deiner Organisation ein geeignetes Mittel zur Annäherung an das Thema. Open Data Zug stellt Dir hierfür gerne eine Eingabemaske online bereit, in der Du und Deine Kolleginnen und Kollegen in einfachen Schritten Basisangaben zu bei Euch vorhandene Daten erfassen könnt. In dieser Phase reichen einige grundlegende Angaben zum Datensatz bereits aus um eine Übersicht zu erhalten:
@@ -32,7 +32,7 @@ Basierend auf diesem Dateninventar können anschliessend die weiteren Schritte a
 <details>
 <summary>
 
-## Rechtliche Prüfung / Auswahl der zu publizierenden Datensätze
+# Rechtliche Prüfung / Auswahl der zu publizierenden Datensätze
 
 </summary>
 
@@ -54,7 +54,7 @@ Es resultiert auf diesem Wege eine Kandidatenliste mit potenziellen OGD-Datensä
 <details>
 <summary>
 
-## Abklärung Datenexport-Möglichkeiten (inkl. ggf. Aktualisierung)
+# Abklärung Datenexport-Möglichkeiten (inkl. ggf. Aktualisierung)
 
 </summary>
 
@@ -70,7 +70,7 @@ So erhalten wir eine Liste mit Daten, die wir sowohl veröffentliche _dürfen_, 
 <details>
 <summary>
 
-## Erfassen der Metadaten im OGD-Katalog
+# Erfassen der Metadaten im OGD-Katalog
 
 </summary>
 Nun erfasst Du für jeden zu publizierenden Datensatz Metadaten. Hierfür bietet der OGD-Katalog entsprechende Eingabemasken, die Dich Schritt-für-Schritt durch die Erfassung führen. Metadaten sind beschreibende Daten. Sie dienen dazu, einem interessierten User beispielsweise zu vermitteln,
@@ -89,7 +89,7 @@ Kurz gesagt, es geht darum, dem User möglichst viele Kontextinformationen darzu
 <details>
 <summary>
 
-## Erfassen der Dateien im OGD-Katalog
+# Erfassen der Dateien im OGD-Katalog
 
 </summary>
 
@@ -104,7 +104,7 @@ Das konkrete Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist
 <details>
 <summary>
 
-## Erstellen von Visualisierungen
+# Erstellen von Visualisierungen
 
 </summary>
 Visualisierungen bieten ergänzend zu Metadaten die Möglichkeit, dem User visuell, im Sinne einer Vorschau, einen Einblick in die Daten zu verschaffen. Mitunter kann es für viele Fragestellungen bereits ausreichend sein, eine Vorschau zu konsultieren und die effektive Datei muss gar nicht erst heruntergeladen werden. So kann der User noch schneller bedient werden. Wir empfehlen, mindestens eine Visualisierung pro Datensatz zu erstellen.
@@ -116,7 +116,7 @@ Wie eine Visualisierung erstellt wird, erfährst Du unter [:arrow_forward: Visua
 <details>
 <summary>
 
-## Review des Datenkatalog-Eintrags
+# Review des Datenkatalog-Eintrags
 
 </summary>
 Sind sowohl die Metadaten wie auch die zugehörigen Dateien erfasst, erhältst Du im OGD-Katalog über "Voransicht" einen kompletten Überblick zu jedem von Dir erfassten Metadatensatz und seinen Distributionen und Visualisierungen. Prüfe hier Deine Angaben, gerne auch im Vieraugenprinzip durch einen Arbeitskollegen / eine Arbeitskollegin.
@@ -138,7 +138,7 @@ Sind sowohl die Metadaten wie auch die zugehörigen Dateien erfasst, erhältst D
 <details>
 <summary>
 
-## Publikation / GO LIVE
+# Publikation / GO LIVE
 
 </summary>
 Nun ist es soweit, Du stehst kurz vor der Daten-Publikation auf dem kantonalen OGD-Katalog. Du solltest bis hierher folgende Schritte durchgegangen sein:
@@ -155,7 +155,7 @@ Wenn Dich Dein Eintrag im OGD-Katalog zufriedenstellt, kannst Du Dich nun mit de
 <details>
 <summary>
 
-## Kommunikation
+# Kommunikation
 
 </summary>
 Last but not least sollte die Datenpublikation nun auch bekanntgemacht werden. Dies kann auf verschiedenen Wegen geschehen. Nebst traditionellen Kanälen wie z.B. Medienmitteilungen, können auch Newsletter oder Social-Media-Posts zur Kommunikation genutzt werden. Du bist frei in der Ausgestaltung der Kommunikation. Wir unterstützen Dich aber natürlich gerne dabei. Wir behalten uns vor, auf unseren Kanälen über die Publikation eines neuen Datensatzes zu berichten (ausser Du wünschst explizit einen "silent launch"). Verwende für die Kommunikation die URL auf den jeweiligen Metadatensatz (und nicht auf die konkrete Downloaddatei) um sicherzustellen, dass der User sämtliche Kontextinformationen mitbekommt.

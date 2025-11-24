@@ -1,5 +1,5 @@
 
-## Speicherort der Dateien
+# Speicherort der Dateien
 Die schlussendlich als OGD-Datensätze auf dem OGD-Katalog publizierten Dateien können auf zwei unterschiedliche Arten bereitgestellt werden:
 
 1. **Dateiupload in den Katalog** auf den OGD-Katalog (Datei ist auf dem Datenkatalog gespeichert)
@@ -10,7 +10,7 @@ Das Vorgehen zur Erfassung einer Datei / eines Links im OGD-Katalog ist [:arrow_
 <details>
 <summary>
 
-### Dateiupload in den Katalog
+## Dateiupload in den Katalog
 
 </summary>
 Ein Dateiupload kann sowohl manuell über die Eingabemaske "Distribution" im Datenkatalog erfolgen, als auch über die Schnittstelle (API) automatisiert werden. Gerade bei selten aktualisierten oder bloss einmalig hochgeladenen Dateien bietet sich der manuelle Upload durch seine Einfachheit an.
@@ -21,7 +21,7 @@ Werden Dateien aber regelmässig (täglich bis monatlich) aktualisiert, ist das 
 <details>
 <summary>
 
-### Verlinkung
+## Verlinkung
 
 </summary>
 Falls Du über einen Webserver verfügst, auf dem Deine Organisation Dateien aus dem Internet zugänglich machen kann, empfehlen wir die Variante "Verlinkung". Auf diese Weise entfällt die zusätzliche Komplexität der Schnittstelle und Du brauchst Dich bloss Deinerseits auf Deinem vertrauten System um die Aktualisierung zu kümmern.
@@ -94,4 +94,4 @@ Du lieferst die Datei in einer festgelegten Form/Struktur, wir von Open Data Zug
 </details>
 
 ***
-[:arrow_backward: zurück zum Hauptprozess](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)
+[:arrow_backward: zurück zum Hauptprozess](https://github.com/statistikZG/opendatazug/wiki)

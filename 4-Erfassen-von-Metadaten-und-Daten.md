@@ -9,7 +9,7 @@ Diese Dokumentation soll Dich dabei anleiten, Metadaten und Distributionen im Zu
 <details closed>
 <summary>
 
-## Im OGD-Katalog anmelden
+# Im OGD-Katalog anmelden
 
 </summary>
 
@@ -32,7 +32,7 @@ Auf folgende Rubriken werden in der Folge näher eingegangen:
 - Dokumente
 - Statistik
 
-## Vorschläge
+# Vorschläge
 
 Hier können Vorschläge für konkrete Datensätze erfasst werden, die zu einem späteren Zeitpunkt als OGD publiziert werden sollen. ![image](https://github.com/statistikZG/opendatazug/assets/58164485/55fcc820-a35a-419e-b643-b361cb8d7c0d) Die Checkliste enthält die zentralen Punkte, die im Vorfeld einer Publikation abzuklären sind (jene mit rotem Ausrufezeichen sind zwingend). Sobald alle Pflichtfelder abgearbeitet wurden, ändert der Balken seine Farbe auf grün, nun kann der Datensatz erfasst werden.
 
@@ -41,7 +41,7 @@ Hier können Vorschläge für konkrete Datensätze erfasst werden, die zu einem 
 <details closed>
 <summary>
 
-## Metadaten erfassen ("Datensätze")
+# Metadaten erfassen ("Datensätze")
 
 </summary>
 
@@ -61,7 +61,7 @@ Fülle nun die Eingabemaske "Empfohlen" Schritt für Schritt aus. Die mit einem 
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/a633a0cb-4ef4-447d-97d0-4698efd78eaf)
 
 
-### :warning: Identifikator
+## :warning: Identifikator
 Das Metadatenfeld "Identifikator" dient als stabile Referenz für einen Metadatensatz. Mit einem Identifikator kann ein Metadatensatz jederzeit eindeutig referenziert werden.
 
 Der Identifikator hat das Format **_[Source-Dataset-ID]@[Source-Organisation-ID]_**
@@ -83,7 +83,7 @@ Während die Datensatz-ID automatisch generiert wird, ist die Organisations-ID d
 <details closed>
 <summary>
 
-## Distributionen erfassen
+# Distributionen erfassen
 
 </summary>
 
@@ -105,7 +105,7 @@ Die Datei wird nun als Distribution dem Datensatz hinzugefügt.
 <details closed>
 <summary>
 
-## Visualisierungen erstellen
+# Visualisierungen erstellen
 
 </summary>
 
@@ -113,7 +113,7 @@ Die Datei wird nun als Distribution dem Datensatz hinzugefügt.
 
 Sowohl für Geodaten wie auch für Sachdaten können Visualisierungen im Sinne einer Vorschau erstellt werden. Vorschauen erleichtern das Verstehen des Dateiinhalts, da die User bereits ohne vorgängigen Dateidownload einen visuellen Vorgeschmack über den Inhalt erhalten.
 
-### Fall GEODATEN
+## Fall GEODATEN
 
 Um eine Geodaten-Visualisierung zu erstellen, muss vorgängig ein Geodienst (WMS) erfasst werden.
 
@@ -123,20 +123,20 @@ Anschliessend kann über "Visualisierung" eine Vorschau erstellt werden. Als Tit
 
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/da8636be-07f8-4db5-8cd2-c50d6053794e)
 
-### Fall SACHDATEN
+## Fall SACHDATEN
 
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/28b2f46e-2d5c-436c-ab96-1fe504d3e885)
 
 Im Falle von Sachdaten stehen mehrere Möglichkeiten der Vorschau zur Auswahl:
 
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/796435b6-ecee-43c7-b8e3-4d2bef98163d)
-#### Diagramme (Balken / Linien)
+### Diagramme (Balken / Linien)
 
 Für Diagramme wird angegeben, welche Spalten der Datentabelle (Distribution) als x-Achse und y-Achse agieren sollen. Als Titel verwenden wir "Diagramm: \[Thema\]"
 
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/9c81b4a7-b609-4ece-a390-3802fda21dd5)
 
-#### Tabelle
+### Tabelle
 
 Im Falle der Tabelle wird die Datentabelle direkt als tabellarische Datenvorschau verwendet. Als Titel verwenden wir "Tabelle: \[Thema\]"
 
@@ -147,7 +147,7 @@ Im Falle der Tabelle wird die Datentabelle direkt als tabellarische Datenvorscha
 <details closed>
 <summary>
 
-## Datensatz publizieren
+# Datensatz publizieren
 
 </summary>
 
@@ -165,7 +165,7 @@ Sobald Du mit den Metadatensatz samt seinen Distributionen zufrieden bist und de
 <summary>
 
 
-## Dokumente
+# Dokumente
 
 </summary>
 
@@ -180,7 +180,7 @@ Als "Dokument" erfasste Dateien können bei jedem beliebigen Metadatensatz refer
 ![image](https://github.com/statistikZG/opendatazug/assets/58164485/5e7aa764-5af7-44a5-a19c-62864be71691)
 
 
-## Statistik
+# Statistik
 
 </summary>
 
@@ -197,4 +197,4 @@ Unter "Statistik" können Zugriffe auf den jeweiligen Datenkatalog und einzelne 
 </details>
 
 ***
-[:arrow_backward: zurück zum Hauptprozess](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)
+[:arrow_backward: zurück zum Hauptprozess](https://github.com/statistikZG/opendatazug/wiki)

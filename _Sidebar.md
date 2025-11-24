@@ -12,6 +12,8 @@
 
 
 ***
-[Glossar](https://github.com/statistikZG/opendatazug/wiki/Glossar-zur-Publikation-von-Open-Government-Data)
-
 [FAQ](https://github.com/statistikZG/opendatazug/wiki/FAQ)
+
+[Glossar](https://github.com/statistikZG/opendatazug/wiki/Glossar)
+
+[Zuger Standard für Nomenklatur](https://github.com/statistikZG/opendatazug/wiki/Zuger-Standard-f%C3%BCr-Nomenklatur)

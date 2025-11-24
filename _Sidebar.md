@@ -1,6 +1,6 @@
 [Willkommen](https://github.com/statistikZG/opendatazug/wiki/Willkommen-bei-Open-Data-Zug)
 
-### [OGD-Datenpublikation (Hauptseite)](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)
+### [OGD-Datenpublikation](https://github.com/statistikZG/opendatazug/wiki/OGD-Datenpublikation)
 
 > [Abklärungen Publikationsprozess](https://github.com/statistikZG/opendatazug/wiki/Abkl%C3%A4rungen-Publikationsprozess)
 
